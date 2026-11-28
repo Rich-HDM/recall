@@ -32,6 +32,14 @@
     "colour": "green"
   },
   {
+    "id": "us",
+    "title": "US States",
+    "subtitle": "States, capitals, cities and rivers",
+    "type": "map",
+    "icon": "flag",
+    "colour": "amber"
+  },
+  {
     "id": "world",
     "title": "World Map",
     "subtitle": "Countries, capitals, seas and lakes",

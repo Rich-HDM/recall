@@ -101,12 +101,14 @@ window.RecallMaps = (function () {
 
   /* ---------- main ---------- */
   function mount(container, kind, data) {
-    const isUK = kind === 'uk';
-    const project = isUK ? mercator : equalEarth;
+    const isUK = kind === 'uk', isWorld = kind === 'world';
+    // US data arrives already projected (Albers, with Alaska and Hawaii as insets).
+    const project = data.projected ? (x, y) => [x, y] : isUK ? mercator : equalEarth;
+    const at = p => (p.x !== undefined ? [p.x, p.y] : project(p.lon, p.lat));
     const W = container.clientWidth || 390, H = container.clientHeight || 600;
 
     // Collect projected features.
-    const areas = (isUK ? data.counties : data.countries).map(f => {
+    const areas = (data.counties || data.states || data.countries).map(f => {
       const rings = f.rings.map(r => r.map(([lon, lat]) => project(lon, lat)));
       let best = rings[0], bestA = -1;
       rings.forEach(r => { const a = ringArea(r); if (a > bestA) { bestA = a; best = r; } });
@@ -131,12 +133,12 @@ window.RecallMaps = (function () {
     // Label tiers by area rank (largest areas show first).
     const sortedAreas = areas.map(a => a.area).sort((x, y) => y - x);
     const q = p => sortedAreas[Math.min(sortedAreas.length - 1, Math.floor(sortedAreas.length * p))] || 0;
-    const tierOf = isUK
+    const tierOf = !isWorld
       ? a => (a >= q(0.2) ? 1 : a >= q(0.45) ? 2 : a >= q(0.75) ? 3 : 4)
       : a => (a >= q(0.07) ? 1 : a >= q(0.2) ? 2 : a >= q(0.5) ? 3 : 4);
 
     // Build SVG.
-    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, 'data-z': '0', role: 'img', 'aria-label': isUK ? 'Map of British counties' : 'Political map of the world' }, container);
+    const svg = el('svg', { viewBox: `0 0 ${W} ${H}`, 'data-z': '0', role: 'img', 'aria-label': isUK ? 'Map of British counties' : isWorld ? 'Political map of the world' : 'Map of US states' }, container);
     svg.style.setProperty('--k', '1');
     const view = el('g', { class: 'view' }, svg);
 
@@ -147,18 +149,28 @@ window.RecallMaps = (function () {
     const gWater = el('g', { class: 'waterlabels hidden-layer' }, view);
     const gRiverLabels = el('g', { class: 'riverlabels hidden-layer' }, view);
     const gPlaces = el('g', { class: 'places hidden-layer' }, view);
+    const placeGroups = {};
+    const placeGroup = name => placeGroups[name] || (placeGroups[name] = name === 'places' ? gPlaces : el('g', { class: 'places hidden-layer' }, view));
 
+    // Labels that must not overlap; higher pri wins when two would collide.
+    const collide = [];
     areas.forEach((a, i) => {
       el('path', { d: pathOf(a.rings), fill: FILLS[colours[i]] }, gLand).appendChild(document.createElementNS(NS, 'title')).textContent = a.name;
-      label(gLabels, a.label[0], a.label[1], a.name, 't' + tierOf(a.area));
+      collide.push({ el: label(gLabels, a.label[0], a.label[1], a.name, 't' + tierOf(a.area)), pri: 1e9 + a.area });
     });
 
     const layers = {};
     const dots = []; // circles whose radius must stay constant on screen
     const offsetTexts = []; // [text, x, y, dx] labels kept a fixed screen distance from their dot
 
-    if (isUK) {
+    if (!isWorld) {
       layers.rivers = [gRivers, gRiverLabels];
+      (data.lakeLabels || []).forEach(l => {
+        const [x, y] = toScreen(at(l));
+        const t = el('text', { x: x.toFixed(1), y: y.toFixed(1), class: 'lake t' + Math.min(3, Math.max(1, l.rank || 3)) }, gRiverLabels);
+        t.textContent = l.name;
+        collide.push({ el: t, pri: 3e8 + (4 - (l.rank || 3)) * 1e6 });
+      });
       (data.rivers || []).forEach(rv => {
         let longest = null;
         rv.coords.forEach(line => {
@@ -172,18 +184,24 @@ window.RecallMaps = (function () {
           const m = longest[Math.floor(longest.length / 2)];
           const t = el('text', { x: m[0].toFixed(1), y: (m[1] - 4).toFixed(1), class: 't2' }, gRiverLabels);
           t.textContent = rv.name;
+          collide.push({ el: t, pri: 2e8 + longest.length });
         }
       });
 
-      layers.places = [gPlaces];
       (data.places || []).forEach(p => {
-        const [x, y] = toScreen(project(p.lon, p.lat));
-        const g = el('g', { class: 't' + Math.min(3, Math.max(1, p.rank || 3)) + (p.rank === 1 ? ' cap' : '') }, gPlaces);
+        const layer = p.layer || 'places';
+        const parent = placeGroup(layer);
+        layers[layer] = [parent];
+        const [x, y] = toScreen(at(p));
+        const red = p.capital || (isUK && p.rank === 1);
+        const g = el('g', { class: 't' + Math.min(3, Math.max(1, p.rank || 3)) + (red ? ' cap' : '') + (p.national ? ' national' : '') }, parent);
         const c = el('circle', { cx: x.toFixed(1), cy: y.toFixed(1), r: 3 }, g);
-        dots.push([c, p.rank === 1 ? 3.5 : 2.6]);
+        dots.push([c, p.national ? 4.5 : p.rank === 1 ? 3.5 : 2.6]);
         const t = el('text', { x: (x + 5).toFixed(1), y: y.toFixed(1) }, g);
         t.textContent = p.name;
         offsetTexts.push([t, x, 6]);
+        const r = Math.min(3, Math.max(1, p.rank || 3));
+        collide.push({ el: g, pri: p.national ? 4e9 : (red ? 2e9 : 5e8) + (4 - r) * 1e6 });
       });
     } else {
       layers.lakes = [gLakes];
@@ -193,6 +211,7 @@ window.RecallMaps = (function () {
         const c = ringCentroid(rings[0]);
         const t = el('text', { x: c[0].toFixed(1), y: c[1].toFixed(1), class: 't3' }, gWater);
         t.textContent = l.name;
+        collide.push({ el: t, pri: 2e8 });
       });
 
       layers.water = [gWater];
@@ -200,11 +219,13 @@ window.RecallMaps = (function () {
         const [x, y] = toScreen(project(w.lon, w.lat));
         const t = el('text', { x: x.toFixed(1), y: y.toFixed(1), class: 't' + Math.min(3, Math.max(1, w.rank || 3)) }, gWater);
         t.textContent = w.name;
+        collide.push({ el: t, pri: 3e8 + (4 - Math.min(3, w.rank || 3)) * 1e6 });
       });
 
       layers.capitals = [gPlaces];
       const tierByCountry = {};
-      areas.forEach(a => { tierByCountry[a.name] = tierOf(a.area); });
+      const areaByCountry = {};
+      areas.forEach(a => { tierByCountry[a.name] = tierOf(a.area); areaByCountry[a.name] = a.area; });
       (data.capitals || []).forEach(p => {
         const [x, y] = toScreen(project(p.lon, p.lat));
         const tier = tierByCountry[p.country] || 4;
@@ -214,11 +235,13 @@ window.RecallMaps = (function () {
         const t = el('text', { x: (x + 4).toFixed(1), y: y.toFixed(1), class: 't' + Math.min(4, tier + 1) }, g);
         t.textContent = p.name;
         offsetTexts.push([t, x, 5]);
+        // A capital ranks just above its own country's name: big countries' capitals beat small countries' names.
+        collide.push({ el: g, pri: 1e9 + (areaByCountry[p.country] || 0) + 0.5 });
       });
     }
 
     /* ---------- pan & zoom ---------- */
-    const minK = 1, maxK = isUK ? 14 : 24;
+    const minK = 1, maxK = isUK ? 14 : isWorld ? 24 : 18;
     let k = 1, tx = 0, ty = 0;
     let frame = null;
 
@@ -232,6 +255,24 @@ window.RecallMaps = (function () {
       const r = 1 / k;
       dots.forEach(([c, base]) => c.setAttribute('r', (base * r).toFixed(2)));
       offsetTexts.forEach(([t, x, dx]) => t.setAttribute('x', (x + dx * r).toFixed(2)));
+      clearTimeout(declutterTimer);
+      declutterTimer = setTimeout(declutter, 140);
+    }
+
+    // Hide any label that would overlap a more important one; re-run once zooming settles.
+    let declutterTimer = null;
+    function declutter() {
+      const pad = 2;
+      const kept = [];
+      collide.slice().sort((a, b) => b.pri - a.pri).forEach(it => {
+        it.el.classList.remove('clash');
+        // Screen rectangle; zero-sized when the label is not drawn (layer off, or hidden at this zoom).
+        const b = it.el.getBoundingClientRect();
+        if (!b.width || !b.height) return;
+        const box = [b.left - pad, b.top - pad, b.right + pad, b.bottom + pad];
+        if (kept.some(o => !(box[2] < o[0] || o[2] < box[0] || box[3] < o[1] || o[3] < box[1]))) it.el.classList.add('clash');
+        else kept.push(box);
+      });
     }
     function schedule() { if (!frame) frame = requestAnimationFrame(apply); }
     function clamp() {
@@ -311,6 +352,7 @@ window.RecallMaps = (function () {
     return {
       setLayer(name, on) {
         (layers[name] || []).forEach(g => g.classList.toggle('hidden-layer', !on));
+        declutter();
       },
       reset() { k = 1; tx = 0; ty = 0; schedule(); }
     };

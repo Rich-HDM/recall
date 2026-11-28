@@ -94,3 +94,15 @@ github.com/nvkelso/natural-earth-vector.
 - City of London is merged into Greater London.
 - 6 of the 52 UK rivers (Humber, Medway, Great Stour, Bann, Lagan, Foyle) are smoothed waypoint polylines only; the other hybrid rivers use real OSM geometry for most of their length with waypoint fills at the gaps.
 - Isle of Man and Channel Islands are not in uk.json.
+
+## us.json
+
+- **States**: Natural Earth `ne_50m_admin_1_states_provinces_lakes` (public domain): the 50 states and the
+  District of Columbia, with lakes cut out so the Great Lakes show as water.
+- **Rivers**: Natural Earth `ne_10m_rivers_lake_centerlines`, filtered to about 60 major US rivers and clipped
+  at the Canadian and Mexican borders.
+- **Places**: the 50 state capitals, Washington, D.C. and about 55 major cities. Coordinates come from Natural
+  Earth `ne_10m_populated_places_simple` where the town is present, otherwise entered by hand.
+- **Projection**: coordinates are pre-projected (`"projected": true`) in the standard "Albers USA" layout,
+  a port of d3's geoAlbersUsa: conic equal-area for the lower 48, with Alaska (shrunk) and Hawaii moved to
+  insets in the south-west. The build script is `build_us.py` in this folder.

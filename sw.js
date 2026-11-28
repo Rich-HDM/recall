@@ -1,5 +1,5 @@
 /* Recall service worker: makes the app work offline. Bump VERSION whenever files change. */
-const VERSION = 'recall-v5';
+const VERSION = 'recall-v6';
 const SHELL = [
   './',
   './index.html',
@@ -16,6 +16,7 @@ const SHELL = [
   './data/world-history.json',
   './data/british-history.json',
   './data/maps/uk.json',
+  './data/maps/us.json',
   './data/maps/world.json'
 ];
 

@@ -9,6 +9,7 @@
     map: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg>',
     globe: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>',
     planet: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M4.5 9.5c-2.4 2.6-2.4 4.6-1.4 5.6 1.8 1.8 8.1-.6 14-6.5S25 1.3 23.2 3.1c-1 1-3.2 1-5.7-.4"/></svg>',
+    flag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 21V4M5 4h13l-2.5 4L18 12H5"/></svg>',
     castle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 21V8h3v2h2V8h2v2h2V8h2v2h2V8h3v13M10 21v-4a2 2 0 0 1 4 0v4M4 8V4h3v4M17 8V4h3v4"/></svg>',
     hourglass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12M6 22h12M7 2c0 6 5 6 5 10s-5 4-5 10M17 2c0 6-5 6-5 10s5 4 5 10"/></svg>',
     chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>',
@@ -162,9 +163,17 @@
   /* ---------------- Maps ---------------- */
   function renderMap(col) {
     document.title = col.title + ' · Recall';
-    const layers = col.id === 'uk'
-      ? [['places', 'Towns & cities'], ['rivers', 'Rivers']]
-      : [['capitals', 'Capitals'], ['water', 'Seas & oceans'], ['lakes', 'Lakes']];
+    const LAYERS = {
+      uk: [['places', 'Towns & cities'], ['rivers', 'Rivers']],
+      us: [['capitals', 'State capitals'], ['cities', 'Major cities'], ['rivers', 'Rivers & lakes']],
+      world: [['capitals', 'Capitals'], ['water', 'Seas & oceans'], ['lakes', 'Lakes']]
+    };
+    const CREDITS = {
+      uk: 'Boundaries: ONS (OGL v3), Natural Earth. Rivers: © OpenStreetMap contributors (ODbL), Natural Earth.',
+      us: 'Map data: Natural Earth (public domain). Alaska and Hawaii are shown as insets, not to scale.',
+      world: 'Map data: Natural Earth (public domain).'
+    };
+    const layers = LAYERS[col.id] || [];
     const checks = layers.map(([k, label]) => `
       <label class="check"><input type="checkbox" data-layer="${k}">${label}</label>`).join('');
 
@@ -176,9 +185,7 @@
           <button type="button" class="reset" data-reset>Reset view</button>
         </div>
         <div class="map-wrap"><div class="map-loading">Loading map…</div></div>
-        <div class="map-foot">${checks}<div class="credit">${col.id === 'uk'
-          ? 'Boundaries: ONS (OGL v3), Natural Earth. Rivers: © OpenStreetMap contributors (ODbL), Natural Earth.'
-          : 'Map data: Natural Earth (public domain).'}</div></div>
+        <div class="map-foot">${checks}<div class="credit">${esc(CREDITS[col.id] || '')}</div></div>
       </div>`;
 
     const wrap = app.querySelector('.map-wrap');
