@@ -266,6 +266,7 @@
       <div class="page pt-legend-wrap">
         <div class="pt-legend-title">Tap a colour to highlight that family</div>
         <div class="pt-legend">${legend}</div>
+        <div class="credit pt-credit">Element data from Periodic-Table-JSON by Bowserinator, based on Wikipedia (CC BY-SA 3.0), checked and extended for Recall.</div>
       </div>
       <div class="sheet-back" hidden></div>
       <div class="sheet" role="dialog" aria-modal="true" hidden></div>`;
@@ -305,9 +306,28 @@
       if (go) location.replace('#/table/' + col.id + '/' + go.dataset.go);
     });
 
-    function stat(label, value, full) {
-      if (value === null || value === undefined || value === '') return '';
-      return `<div class="stat ${full ? 'full' : ''}"><div class="stat-l">${label}</div><div class="stat-v">${value}</div></div>`;
+    // Pairs of small boxes, then full-width ones. If a value is missing, the last small box
+    // stretches so the grid never leaves a gap.
+    function stats(e, iso) {
+      const half = [
+        ['Atomic number', e.n + '<small>protons</small>'],
+        ['Mass number', e.massNumber + `<small>${iso}: ${esc(e.name.toLowerCase())}\u2011${e.massNumber}</small>`],
+        ['Atomic mass', esc(e.mass) + `<small>${e.mass[0] === '[' ? 'no stable form' : 'average of all forms'}</small>`],
+        ['State at room temperature', esc(e.state)],
+        ['Group', e.group ? e.group : '–'],
+        ['Period', e.period],
+        ['Melting point', e.melt && esc(e.melt)],
+        ['Boiling point', e.boil && esc(e.boil)],
+        ['Density', e.density && esc(e.density)],
+        ['Block', e.block + '-block']
+      ].filter(([, v]) => v !== null && v !== undefined && v !== '');
+      const full = [
+        ['Electron arrangement', esc(sup(e.config))],
+        ['Discovered', e.discovered && esc(e.discovered)],
+        ['Where the name comes from', e.origin && esc(e.origin)]
+      ].filter(([, v]) => v);
+      const box = ([l, v], wide) => `<div class="stat ${wide ? 'full' : ''}"><div class="stat-l">${l}</div><div class="stat-v">${v}</div></div>`;
+      return half.map((x, i) => box(x, half.length % 2 === 1 && i === half.length - 1)).join('') + full.map(x => box(x, true)).join('');
     }
 
     function openEl(n) {
@@ -325,24 +345,10 @@
           <div class="big-tile"><span class="el-n">${e.n}</span><span class="el-sym">${esc(e.sym)}</span><span class="big-mass">${esc(e.mass)}</span></div>
           <div>
             <h2>${esc(e.name)}</h2>
-            <span class="tag">${esc(c.label)}</span>
+            <span class="tag">${esc(c.one || c.label)}</span>
           </div>
         </div>
-        <div class="stats">
-          ${stat('Atomic number', e.n + '<small>protons</small>')}
-          ${stat('Mass number', e.massNumber + `<small>${iso}: ${esc(e.name.toLowerCase())}\u2011${e.massNumber}</small>`)}
-          ${stat('Atomic mass', esc(e.mass) + `<small>${e.mass[0] === '[' ? 'no stable form' : 'average of all forms'}</small>`)}
-          ${stat('State at room temperature', esc(e.state))}
-          ${stat('Group', e.group ? e.group : '–')}
-          ${stat('Period', e.period)}
-          ${stat('Melting point', e.melt && esc(e.melt))}
-          ${stat('Boiling point', e.boil && esc(e.boil))}
-          ${stat('Density', e.density && esc(e.density))}
-          ${stat('Block', e.block + '-block')}
-          ${stat('Electron arrangement', esc(sup(e.config)), true)}
-          ${stat('Discovered', e.discovered && esc(e.discovered), true)}
-          ${stat('Name', e.origin && esc(e.origin), true)}
-        </div>
+        <div class="stats">${stats(e, iso)}</div>
         ${(e.facts || []).length ? `<ul class="facts sheet-facts">${e.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
         <div class="sheet-nav">
           ${prev ? `<button data-go="${prev.n}" class="nav-prev">${ICONS.back}<span><b>${esc(prev.sym)}</b> ${esc(prev.name)}</span></button>` : '<span></span>'}

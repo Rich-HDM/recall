@@ -374,3 +374,4 @@ body.sheet-open { overflow: hidden; }
 .sheet-nav .nav-prev { padding-left: 8px; }
 .sheet-nav .nav-next { padding-right: 8px; }
 .sheet-nav svg { width: 20px; height: 20px; flex: none; }
+.pt-credit { margin-top: 18px; font-size: 12px; color: var(--muted); line-height: 1.4; }

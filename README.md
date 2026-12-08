@@ -1,7 +1,7 @@
 # Recall
 
 A small, read-only reference app for things worth memorising: British kings and queens,
-Prime Ministers, US Presidents, two zoomable maps and two timelines. Built for a phone,
+Prime Ministers, US Presidents, zoomable maps, timelines, Top 10s and the periodic table. Built for a phone,
 installable to the home screen, works offline.
 
 ## How it is built
@@ -31,6 +31,15 @@ Each list file looks like this:
   ]
 }
 ```
+
+Top 10s (`data/top-tens.json`) use the same shape plus `"collapsible": true`; each group has
+`category`, `measure` and `note`, and each item has `rank` and `value` instead of `dates`.
+
+The periodic table (`data/elements.json`, collection type `table`) has a `categories` list
+(key, label, colour) and one record per element: `n`, `sym`, `name`, `mass`, `massNumber`,
+`group`, `period`, `block`, `cat`, `state`, `melt`, `boil`, `density`, `config`, `x`, `y`
+(grid position; rows 9 and 10 are the lanthanides and actinides), `discovered`, `origin`, `facts`.
+Numeric data comes from Periodic-Table-JSON (CC BY-SA 3.0), corrected where needed.
 
 Colours: red, orange, amber, green, teal, blue, indigo, purple, pink, brown, grey.
 
