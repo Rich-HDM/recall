@@ -70,5 +70,13 @@
     "type": "list",
     "icon": "castle",
     "colour": "indigo"
+  },
+  {
+    "id": "top-tens",
+    "title": "Top 10s",
+    "subtitle": "Biggest, highest and best-selling",
+    "type": "list",
+    "icon": "trophy",
+    "colour": "brown"
   }
 ]

@@ -11,6 +11,7 @@
     planet: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M4.5 9.5c-2.4 2.6-2.4 4.6-1.4 5.6 1.8 1.8 8.1-.6 14-6.5S25 1.3 23.2 3.1c-1 1-3.2 1-5.7-.4"/></svg>',
     flag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 21V4M5 4h13l-2.5 4L18 12H5"/></svg>',
     castle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 21V8h3v2h2V8h2v2h2V8h2v2h2V8h3v13M10 21v-4a2 2 0 0 1 4 0v4M4 8V4h3v4M17 8V4h3v4"/></svg>',
+    trophy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 21h8M9 18h6v3H9z"/></svg>',
     hourglass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12M6 22h12M7 2c0 6 5 6 5 10s-5 4-5 10M17 2c0 6-5 6-5 10s5 4 5 10"/></svg>',
     chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>',
     back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>'
@@ -81,9 +82,11 @@
   function renderList(col, data) {
     document.title = col.title + ' · Recall';
     const open = getOpen(col.id);
+    const fold = !!data.collapsible; // Top 10s: each group is a card that opens and closes
     let n = 0;
+    let lastCat = null;
 
-    const groups = data.groups.map(g => {
+    const groups = data.groups.map((g, gi) => {
       const items = g.items.map(it => {
         const key = col.id + ':' + n++;
         const isOpen = open.has(key);
@@ -92,14 +95,40 @@
         return `
           <div class="item ${isOpen ? 'open' : ''} ${pt ? tone(pt) : ''}" data-key="${key}">
             <button class="row" aria-expanded="${isOpen}">
+              ${it.rank !== undefined ? `<span class="rank">${esc(it.rank)}</span>` : ''}
               <span class="name">${esc(it.name)}</span>
               ${it.tag ? `<span class="tag">${esc(it.tag)}</span>` : ''}
-              <span class="dates">${esc(it.dates || '')}</span>
+              <span class="dates">${esc(it.dates || it.value || '')}</span>
               <span class="chev">${ICONS.chevron}</span>
             </button>
             <ul class="facts">${facts || '<li class="note">No notes yet.</li>'}</ul>
           </div>`;
       }).join('');
+
+      if (fold) {
+        const gkey = 'g:' + gi;
+        const gOpen = open.has(gkey);
+        let catHead = '';
+        if (g.category && g.category !== lastCat) {
+          lastCat = g.category;
+          catHead = `<div class="group-head cat ${tone(g.colour)}"><div class="name"><span class="dot"></span>${esc(g.category)}</div></div>`;
+        }
+        return `${catHead}
+        <section class="fold ${tone(g.colour)} ${gOpen ? 'open' : ''}" data-gkey="${gkey}">
+          <button class="fold-head" aria-expanded="${gOpen}">
+            <span class="fold-text">
+              <span class="fold-name">${esc(g.name)}</span>
+              ${g.measure ? `<span class="fold-measure">${esc(g.measure)}</span>` : ''}
+            </span>
+            <span class="chev">${ICONS.chevron}</span>
+          </button>
+          <div class="fold-body">
+            ${items}
+            ${g.note ? `<div class="fold-note">${esc(g.note)}</div>` : ''}
+          </div>
+        </section>`;
+      }
+
       return `
         <section class="group ${tone(g.colour)}">
           <div class="group-head">
@@ -129,24 +158,46 @@
 
     const page = app.firstElementChild;
 
+    function closeAll(sel) {
+      page.querySelectorAll(sel + '.open').forEach(o => {
+        o.classList.remove('open');
+        o.querySelector('[aria-expanded]').setAttribute('aria-expanded', 'false');
+      });
+    }
+    function saveState() {
+      const keys = [...page.querySelectorAll('.fold.open, .item.open')].map(el => el.dataset.gkey || el.dataset.key);
+      saveOpen(col.id, new Set(keys));
+    }
+    // keep a just-opened block comfortably in view below the sticky bar
+    function bringIntoView(el) {
+      const top = el.getBoundingClientRect().top;
+      if (top < 64) window.scrollBy({ top: top - 64, behavior: 'smooth' });
+    }
+
     // One entry open at a time: opening an entry closes the previous one.
+    // On Top 10s, one list open at a time too.
     page.addEventListener('click', e => {
+      const head = e.target.closest('.fold-head');
+      if (head) {
+        const fold = head.parentElement;
+        const nowOpen = !fold.classList.contains('open');
+        closeAll('.item');
+        closeAll('.fold');
+        fold.classList.toggle('open', nowOpen);
+        head.setAttribute('aria-expanded', nowOpen);
+        saveState();
+        if (nowOpen) bringIntoView(fold);
+        return;
+      }
       const row = e.target.closest('.row');
       if (!row) return;
       const item = row.parentElement;
       const nowOpen = !item.classList.contains('open');
-      page.querySelectorAll('.item.open').forEach(o => {
-        o.classList.remove('open');
-        o.querySelector('.row').setAttribute('aria-expanded', 'false');
-      });
+      closeAll('.item');
       item.classList.toggle('open', nowOpen);
       row.setAttribute('aria-expanded', nowOpen);
-      saveOpen(col.id, nowOpen ? new Set([item.dataset.key]) : new Set());
-      if (nowOpen) {
-        // keep the opened entry comfortably in view below the sticky bar
-        const top = item.getBoundingClientRect().top;
-        if (top < 64) window.scrollBy({ top: top - 64, behavior: 'smooth' });
-      }
+      saveState();
+      if (nowOpen) bringIntoView(item);
     });
 
     // Slim sticky bar with the back button appears once the big heading has scrolled away.

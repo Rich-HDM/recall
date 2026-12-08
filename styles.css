@@ -230,3 +230,38 @@ svg .hidden-layer { display: none; }
 svg .clash { visibility: hidden; }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* ---------- Top 10s: one card per list, opens and closes ---------- */
+.group-head.cat { margin-top: 22px; }
+.head + .group-head.cat { margin-top: 4px; }
+.fold {
+  background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow);
+  overflow: hidden; margin-bottom: 10px;
+  border-left: 5px solid var(--tone);
+}
+.fold-head {
+  display: flex; align-items: center; gap: 12px; width: 100%;
+  background: transparent; border: 0; padding: 13px 14px 13px 13px; min-height: 60px;
+  text-align: left; cursor: pointer; -webkit-tap-highlight-color: transparent;
+}
+.fold-text { flex: 1; display: flex; flex-direction: column; gap: 1px; }
+.fold-name { font-size: 17px; font-weight: 800; line-height: 1.25; }
+.fold-measure { font-size: 13px; font-weight: 700; color: var(--muted); line-height: 1.35; }
+.fold .fold-head .chev { width: 20px; height: 20px; color: #C7CAD6; flex: none; transition: transform 0.15s ease; }
+.fold.open .fold-head { background: var(--tone-bg); }
+.fold.open .fold-name { color: var(--tone); }
+.fold.open .fold-head .chev { transform: rotate(180deg); color: var(--tone); }
+.fold-body { display: none; }
+.fold.open .fold-body { display: block; }
+.fold-body .item { border-top: 1px solid var(--line); }
+.fold-note { padding: 10px 14px 12px; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); line-height: 1.4; }
+
+.row .rank {
+  width: 26px; height: 26px; border-radius: 13px; flex: none;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--tone-bg); color: var(--tone);
+  font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums;
+}
+.fold .item.open .row .name { color: var(--tone); }
+.fold .item.open .row .chev { color: var(--tone); }
+.fold .item.open .row, .fold .item.open .facts { background: #FAFAFC; }
