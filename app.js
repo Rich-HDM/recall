@@ -12,6 +12,9 @@
     flag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M5 21V4M5 4h13l-2.5 4L18 12H5"/></svg>',
     castle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 21V8h3v2h2V8h2v2h2V8h2v2h2V8h3v13M10 21v-4a2 2 0 0 1 4 0v4M4 8V4h3v4M17 8V4h3v4"/></svg>',
     trophy: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0V4zM7 6H4v1a3 3 0 0 0 3 3M17 6h3v1a3 3 0 0 1-3 3M12 14v4M8 21h8M9 18h6v3H9z"/></svg>',
+    atom: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="1.6" fill="currentColor"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/></svg>',
+    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+    next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>',
     hourglass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h12M6 22h12M7 2c0 6 5 6 5 10s-5 4-5 10M17 2c0 6-5 6-5 10s5 4 5 10"/></svg>',
     chevron: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg>',
     back: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>'
@@ -211,6 +214,152 @@
     window.scrollTo(0, 0);
   }
 
+  /* ---------------- Periodic table ---------------- */
+  const SUP = { 0: '⁰', 1: '¹', 2: '²', 3: '³', 4: '⁴', 5: '⁵', 6: '⁶', 7: '⁷', 8: '⁸', 9: '⁹' };
+  function sup(config) {
+    return String(config || '').replace(/([spdf])(\d+)/g, (m, l, d) => l + d.split('').map(c => SUP[c]).join(''));
+  }
+
+  let table = null; // { col, data, page, openEl(n) } while the table page is showing
+
+  function renderTable(col, data, elNum) {
+    document.title = col.title + ' · Recall';
+    const cats = data.categories;
+    const catOf = Object.fromEntries(cats.map(c => [c.key, c]));
+    const els = data.elements;
+
+    // Size the cells to the screen: never below a comfortable touch target.
+    const avail = Math.min(window.innerWidth, 1240) - 40 - 22;
+    const cell = Math.max(48, Math.min(74, Math.floor((avail - 17 * 3) / 18)));
+    const wide = cell >= 62;
+
+    const cells = els.map(e => {
+      const c = catOf[e.cat] || catOf.unknown;
+      const row = e.y + 1; // row 1 = group numbers, rows 2–8 = periods, row 9 = gap, rows 10–11 = f-block
+      return `<button class="el c-${e.cat} ${tone(c.colour)}" data-n="${e.n}" style="grid-column:${e.x + 1};grid-row:${row}" aria-label="${esc(e.name)}, ${e.n}">
+        <span class="el-n">${e.n}</span><span class="el-sym">${esc(e.sym)}</span>${wide ? `<span class="el-name">${esc(e.name)}</span>` : ''}
+      </button>`;
+    }).join('');
+    const groupNums = Array.from({ length: 18 }, (_, i) => `<span class="pt-gnum" style="grid-column:${i + 2};grid-row:1">${i + 1}</span>`).join('');
+    const periodNums = Array.from({ length: 7 }, (_, i) => `<span class="pt-pnum" style="grid-column:1;grid-row:${i + 2}">${i + 1}</span>`).join('');
+    const lan = catOf.lanthanide, act = catOf.actinide;
+    const holders = `
+      <span class="el holder c-lanthanide ${tone(lan.colour)}" style="grid-column:4;grid-row:7"><span class="el-sym">57–71</span></span>
+      <span class="el holder c-actinide ${tone(act.colour)}" style="grid-column:4;grid-row:8"><span class="el-sym">89–103</span></span>`;
+    const legend = cats.map(c => `<button class="chip ${tone(c.colour)}" data-cat="${c.key}"><span class="dot"></span>${esc(c.label)}</button>`).join('');
+
+    app.innerHTML = `
+      <div class="page pt-page ${tone(col.colour)}" data-table="${col.id}">
+        <a class="back" href="#/">${ICONS.back}Home</a>
+        <div class="head">
+          <div>
+            <h1>${esc(col.title)}</h1>
+            <div class="sub">${esc(col.subtitle || '')}</div>
+          </div>
+          <div class="badge">${ICONS[col.icon] || ''}</div>
+        </div>
+        <div class="pt-hint">Tap an element to see its details.<span class="pt-swipe"> Swipe sideways to see the whole table.</span></div>
+      </div>
+      <div class="pt-scroll">
+        <div class="pt-grid ${wide ? 'wide' : ''}" style="--cell:${cell}px">${groupNums}${periodNums}${holders}${cells}</div>
+      </div>
+      <div class="page pt-legend-wrap">
+        <div class="pt-legend-title">Tap a colour to highlight that family</div>
+        <div class="pt-legend">${legend}</div>
+      </div>
+      <div class="sheet-back" hidden></div>
+      <div class="sheet" role="dialog" aria-modal="true" hidden></div>`;
+
+    const grid = app.querySelector('.pt-grid');
+    const scroller = app.querySelector('.pt-scroll');
+    const sheet = app.querySelector('.sheet');
+    const back = app.querySelector('.sheet-back');
+    app.querySelector('.pt-swipe').hidden = scroller.scrollWidth <= scroller.clientWidth + 2;
+
+    // Legend: highlight one family at a time.
+    app.querySelector('.pt-legend').addEventListener('click', e => {
+      const chip = e.target.closest('.chip');
+      if (!chip) return;
+      const on = grid.dataset.focus !== chip.dataset.cat;
+      app.querySelectorAll('.chip.on').forEach(x => x.classList.remove('on'));
+      if (on) { grid.dataset.focus = chip.dataset.cat; chip.classList.add('on'); }
+      else delete grid.dataset.focus;
+    });
+
+    // The open element lives in the address (#/table/elements/6), so the phone's Back button closes it.
+    let pushed = false; // did we add the history entry that the sheet sits on?
+    function closeSheet() {
+      if (pushed) { pushed = false; history.back(); } else location.replace('#/table/' + col.id);
+    }
+    grid.addEventListener('click', e => {
+      const b = e.target.closest('button.el');
+      if (!b) return;
+      if (location.hash.split('/').length > 3) location.replace('#/table/' + col.id + '/' + b.dataset.n);
+      else { pushed = true; location.hash = '#/table/' + col.id + '/' + b.dataset.n; }
+    });
+    back.addEventListener('click', closeSheet);
+    document.addEventListener('keydown', e => { if (e.key === 'Escape' && sheet.isConnected && !sheet.hidden) closeSheet(); });
+    sheet.addEventListener('click', e => {
+      if (e.target.closest('[data-close]')) closeSheet();
+      const go = e.target.closest('[data-go]');
+      if (go) location.replace('#/table/' + col.id + '/' + go.dataset.go);
+    });
+
+    function stat(label, value, full) {
+      if (value === null || value === undefined || value === '') return '';
+      return `<div class="stat ${full ? 'full' : ''}"><div class="stat-l">${label}</div><div class="stat-v">${value}</div></div>`;
+    }
+
+    function openEl(n) {
+      grid.querySelectorAll('.el.sel').forEach(x => x.classList.remove('sel'));
+      const e = els.find(x => x.n === n);
+      if (!e) { pushed = false; sheet.hidden = true; back.hidden = true; document.body.classList.remove('sheet-open'); return; }
+      const c = catOf[e.cat] || catOf.unknown;
+      const prev = els.find(x => x.n === n - 1), next = els.find(x => x.n === n + 1);
+      const iso = e.isotope === 'common' ? 'most common form' : 'longest-lasting form';
+      sheet.className = 'sheet ' + tone(c.colour);
+      sheet.innerHTML = `
+        <div class="sheet-grip"></div>
+        <button class="sheet-x" data-close aria-label="Close">${ICONS.close}</button>
+        <div class="sheet-head">
+          <div class="big-tile"><span class="el-n">${e.n}</span><span class="el-sym">${esc(e.sym)}</span><span class="big-mass">${esc(e.mass)}</span></div>
+          <div>
+            <h2>${esc(e.name)}</h2>
+            <span class="tag">${esc(c.label)}</span>
+          </div>
+        </div>
+        <div class="stats">
+          ${stat('Atomic number', e.n + '<small>protons</small>')}
+          ${stat('Mass number', e.massNumber + `<small>${iso}: ${esc(e.name.toLowerCase())}\u2011${e.massNumber}</small>`)}
+          ${stat('Atomic mass', esc(e.mass) + `<small>${e.mass[0] === '[' ? 'no stable form' : 'average of all forms'}</small>`)}
+          ${stat('State at room temperature', esc(e.state))}
+          ${stat('Group', e.group ? e.group : '–')}
+          ${stat('Period', e.period)}
+          ${stat('Melting point', e.melt && esc(e.melt))}
+          ${stat('Boiling point', e.boil && esc(e.boil))}
+          ${stat('Density', e.density && esc(e.density))}
+          ${stat('Block', e.block + '-block')}
+          ${stat('Electron arrangement', esc(sup(e.config)), true)}
+          ${stat('Discovered', e.discovered && esc(e.discovered), true)}
+          ${stat('Name', e.origin && esc(e.origin), true)}
+        </div>
+        ${(e.facts || []).length ? `<ul class="facts sheet-facts">${e.facts.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
+        <div class="sheet-nav">
+          ${prev ? `<button data-go="${prev.n}" class="nav-prev">${ICONS.back}<span><b>${esc(prev.sym)}</b> ${esc(prev.name)}</span></button>` : '<span></span>'}
+          ${next ? `<button data-go="${next.n}" class="nav-next"><span><b>${esc(next.sym)}</b> ${esc(next.name)}</span>${ICONS.next}</button>` : '<span></span>'}
+        </div>`;
+      sheet.hidden = false; back.hidden = false;
+      document.body.classList.add('sheet-open');
+      sheet.scrollTop = 0;
+      const btn = grid.querySelector(`.el[data-n="${n}"]`);
+      if (btn) btn.classList.add('sel');
+    }
+
+    table = { id: col.id, openEl, cell };
+    window.scrollTo(0, 0);
+    openEl(elNum);
+  }
+
   /* ---------------- Maps ---------------- */
   function renderMap(col) {
     document.title = col.title + ' · Recall';
@@ -257,6 +406,7 @@
 
   /* ---------------- Router ---------------- */
   async function route() {
+    document.body.classList.remove('sheet-open');
     const hash = location.hash.replace(/^#/, '') || '/';
     const parts = hash.split('/').filter(Boolean); // e.g. ['list', 'monarchs']
     try {
@@ -265,6 +415,12 @@
       const col = collections.find(c => c.id === parts[1]);
       if (!col) return renderHome();
       if (col.type === 'map') return renderMap(col);
+      if (col.type === 'table') {
+        const n = parts[2] ? Number(parts[2]) : null;
+        // Opening or closing an element only changes the sheet, not the whole page.
+        if (table && table.id === col.id && app.querySelector('[data-table="' + col.id + '"]')) return table.openEl(n);
+        return renderTable(col, await loadJSON('data/' + col.id + '.json'), n);
+      }
       const data = await loadJSON('data/' + col.id + '.json');
       return renderList(col, data);
     } catch (err) {
@@ -276,11 +432,14 @@
   route();
 
   // Maps are sized to the screen when built, so rebuild them if the screen changes shape.
-  let resizeTimer = null;
+  let resizeTimer = null, lastWidth = window.innerWidth;
   window.addEventListener('resize', () => {
-    if (!app.querySelector('.map-page')) return;
+    // Phones fire resize when the address bar slides; only rebuild if the width really changed.
+    if (window.innerWidth === lastWidth && !app.querySelector('.map-page')) return;
+    lastWidth = window.innerWidth;
+    if (!app.querySelector('.map-page, .pt-page')) return;
     clearTimeout(resizeTimer);
-    resizeTimer = setTimeout(route, 250);
+    resizeTimer = setTimeout(() => { table = null; route(); }, 250);
   });
 
   /* ---------------- Offline support ---------------- */

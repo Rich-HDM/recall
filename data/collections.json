@@ -78,5 +78,13 @@
     "type": "list",
     "icon": "trophy",
     "colour": "brown"
+  },
+  {
+    "id": "elements",
+    "title": "Periodic Table",
+    "subtitle": "All 118 elements",
+    "type": "table",
+    "icon": "atom",
+    "colour": "teal"
   }
 ]
