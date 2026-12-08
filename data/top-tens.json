@@ -1,0 +1,2405 @@
+{
+ "collapsible": true,
+ "groups": [
+  {
+   "name": "Largest countries by land area",
+   "category": "The Earth",
+   "colour": "green",
+   "measure": "Land area (excluding inland water), km²",
+   "note": "Source: CIA World Factbook. Ranked by land only, so lakes and rivers are not counted.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Russia",
+     "value": "16.38m km²",
+     "facts": [
+      "It stretches across Eastern Europe and northern Asia.",
+      "It spans 11 time zones from west to east.",
+      "Its total area, including lakes, is slightly bigger than the surface of Pluto.",
+      "It covers about one-ninth of all the land on Earth."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "China",
+     "value": "9.33m km²",
+     "facts": [
+      "It is in East Asia and borders 14 countries, tied with Russia for the most.",
+      "By total area, counting water, it usually drops to fourth behind Canada and the US.",
+      "The whole country runs on one time zone, Beijing time.",
+      "Its land includes the Gobi Desert and the north side of Mount Everest."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "United States",
+     "value": "9.15m km²",
+     "facts": [
+      "It covers the middle of North America, plus Alaska and Hawaii.",
+      "By total area, counting lakes and coastal water, it ranks third behind Canada.",
+      "Alaska is its largest state, more than twice the size of Texas.",
+      "It shares the Great Lakes with Canada."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Canada",
+     "value": "9.09m km²",
+     "facts": [
+      "It covers the northern half of North America.",
+      "Counting its lakes and rivers, it jumps to second largest in the world.",
+      "It has more lakes than any other country.",
+      "It has the longest coastline of any country."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Brazil",
+     "value": "8.36m km²",
+     "facts": [
+      "It is the largest country in South America, covering nearly half the continent.",
+      "It borders every South American country except Chile and Ecuador.",
+      "Most of the Amazon rainforest lies inside its borders."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Australia",
+     "value": "7.68m km²",
+     "facts": [
+      "It lies between the Indian and Pacific Oceans in the southern half of the world.",
+      "It is the largest country with no land border with any other country.",
+      "Most Australians live near the coast, away from the dry interior.",
+      "It is the driest inhabited continent."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "India",
+     "value": "2.97m km²",
+     "facts": [
+      "It is the largest country in South Asia.",
+      "It is less than a third of the size of Russia but has about ten times the people.",
+      "Its northern border runs along the Himalayas."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Argentina",
+     "value": "2.74m km²",
+     "facts": [
+      "It runs down the eastern side of South America, from the tropics to near Antarctica.",
+      "It is the largest Spanish-speaking country in the world by area.",
+      "Aconcagua, the highest mountain outside Asia, is in Argentina."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Kazakhstan",
+     "value": "2.70m km²",
+     "facts": [
+      "It is in Central Asia, south of Russia.",
+      "It is the largest landlocked country in the world.",
+      "Most crewed Russian space launches take off from Baikonur in Kazakhstan."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Algeria",
+     "value": "2.38m km²",
+     "facts": [
+      "It is in North Africa, on the Mediterranean coast.",
+      "It has been Africa's largest country since South Sudan split from Sudan in 2011.",
+      "More than four-fifths of it lies in the Sahara Desert."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Most populous countries",
+   "category": "The Earth",
+   "colour": "green",
+   "measure": "Estimated population, mid-2026",
+   "note": "Source: UN World Population Prospects 2024 (latest edition), estimates for 1 July 2026.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "India",
+     "value": "1.48bn",
+     "facts": [
+      "It is in South Asia and is the world's largest democracy.",
+      "It overtook China as the most populous country in 2023.",
+      "More than one in six people on Earth live in India.",
+      "The UN expects it to stay the most populous country all this century."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "China",
+     "value": "1.41bn",
+     "facts": [
+      "It is in East Asia, with its capital in Beijing.",
+      "Its population has been shrinking every year since 2022.",
+      "It had a one-child policy from 1980 until 2015."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "United States",
+     "value": "349m",
+     "facts": [
+      "It is in North America and has 50 states.",
+      "It has the largest population of any country outside Asia.",
+      "California is its most populous state, with about 39 million people."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Indonesia",
+     "value": "288m",
+     "facts": [
+      "It is in South-East Asia and is made up of over 17,000 islands.",
+      "Its island of Java is the most populous island in the world.",
+      "It has more Muslims than any other country."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Pakistan",
+     "value": "259m",
+     "facts": [
+      "It is in South Asia, between India, Afghanistan and Iran.",
+      "Karachi is its largest city and main sea port.",
+      "Its capital, Islamabad, was built as a new city in the 1960s."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Nigeria",
+     "value": "242m",
+     "facts": [
+      "It is in West Africa, on the Gulf of Guinea.",
+      "It has the largest population in Africa.",
+      "Its people are very young, with a typical age of about 18.",
+      "More than 500 languages are spoken there."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Brazil",
+     "value": "214m",
+     "facts": [
+      "It is the largest country in South America.",
+      "It has more Portuguese speakers than any other country, including Portugal.",
+      "São Paulo is its largest city."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Bangladesh",
+     "value": "178m",
+     "facts": [
+      "It is in South Asia, almost surrounded by India.",
+      "It has over twice the UK's population in a smaller area than the UK.",
+      "It is one of the most crowded large countries on Earth."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Russia",
+     "value": "143m",
+     "facts": [
+      "It spans Eastern Europe and northern Asia.",
+      "It is the most populous country in Europe.",
+      "Its population has been slowly falling for years."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Ethiopia",
+     "value": "139m",
+     "facts": [
+      "It is in the Horn of Africa, in the east of the continent.",
+      "It is the most populous landlocked country in the world.",
+      "Its capital, Addis Ababa, is home to the African Union headquarters."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Highest mountains",
+   "category": "The Earth",
+   "colour": "green",
+   "measure": "Height above sea level, metres",
+   "note": "Source: Wikipedia, List of highest mountains on Earth. All ten are in Asia.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Mount Everest",
+     "value": "8,849 m",
+     "facts": [
+      "It sits on the border of Nepal and China, in the Himalayas.",
+      "Tenzing Norgay and Edmund Hillary first reached the top in 1953.",
+      "Its height was re-measured in 2020 by Nepal and China together.",
+      "In Nepal it is called Sagarmatha."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "K2",
+     "value": "8,611 m",
+     "facts": [
+      "It is on the border of Pakistan and China, in the Karakoram range.",
+      "Climbers call it the Savage Mountain because it is so dangerous.",
+      "An Italian team first climbed it in 1954.",
+      "A Nepali team made the first winter climb in 2021."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Kangchenjunga",
+     "value": "8,586 m",
+     "facts": [
+      "It is on the border of Nepal and India, in the Himalayas.",
+      "It was thought to be the highest mountain in the world until 1852.",
+      "The first climbers in 1955 stopped just below the top out of respect for local beliefs."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Lhotse",
+     "value": "8,516 m",
+     "facts": [
+      "It is on the border of Nepal and China, right next to Everest.",
+      "Its name means South Peak, as it is joined to Everest by a ridge.",
+      "A Swiss team first climbed it in 1956."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Makalu",
+     "value": "8,485 m",
+     "facts": [
+      "It is on the border of Nepal and China, about 19 km from Everest.",
+      "It is shaped like a huge four-sided pyramid.",
+      "A French team first climbed it in 1955."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Cho Oyu",
+     "value": "8,188 m",
+     "facts": [
+      "It is on the border of Nepal and China, about 20 km west of Everest.",
+      "It is often called the easiest of the 8,000-metre peaks to climb.",
+      "An Austrian team first climbed it in 1954."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Dhaulagiri",
+     "value": "8,167 m",
+     "facts": [
+      "It is in Nepal, in the Himalayas.",
+      "Its name means White Mountain.",
+      "In the early 1800s it was thought to be the highest mountain on Earth.",
+      "A Swiss-led team first climbed it in 1960."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Manaslu",
+     "value": "8,163 m",
+     "facts": [
+      "It is in central Nepal, in the Himalayas.",
+      "Its name means Mountain of the Spirit.",
+      "A Japanese team first climbed it in 1956."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Nanga Parbat",
+     "value": "8,126 m",
+     "facts": [
+      "It is in Pakistan, at the western end of the Himalayas.",
+      "It is nicknamed Killer Mountain because so many climbers died there.",
+      "Hermann Buhl reached the top alone in 1953.",
+      "Its Rupal Face rises about 4,600 metres from base to summit."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Annapurna I",
+     "value": "8,091 m",
+     "facts": [
+      "It is in central Nepal, in the Himalayas.",
+      "In 1950 it became the first 8,000-metre peak ever climbed.",
+      "It has one of the highest death rates of any big mountain."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Largest lakes",
+   "category": "The Earth",
+   "colour": "green",
+   "measure": "Surface area, km²",
+   "note": "Source: Wikipedia, List of lakes by area. Areas vary a little between sources.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Caspian Sea",
+     "value": "371,000 km²",
+     "facts": [
+      "It lies between Europe and Asia, bordered by Russia, Iran and three other countries.",
+      "It is called a sea because its water is salty, but it is enclosed by land.",
+      "It is bigger than Germany.",
+      "Its water is about a third as salty as the ocean."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Lake Superior",
+     "value": "82,100 km²",
+     "facts": [
+      "It is on the border of the United States and Canada.",
+      "It is the largest freshwater lake in the world by surface area.",
+      "It could hold all the other Great Lakes plus three more Lake Eries."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Lake Victoria",
+     "value": "68,870 km²",
+     "facts": [
+      "It is in East Africa, shared by Uganda, Kenya and Tanzania.",
+      "It is the largest lake in Africa.",
+      "The White Nile flows out of it on its way to Egypt.",
+      "The explorer John Speke named it after Queen Victoria in 1858."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Lake Huron",
+     "value": "59,600 km²",
+     "facts": [
+      "It is on the border of the United States and Canada.",
+      "It is joined to Lake Michigan by a strait, so the two are really one lake.",
+      "Manitoulin Island in Lake Huron is the largest island in any lake."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Lake Michigan",
+     "value": "58,000 km²",
+     "facts": [
+      "It is the only Great Lake entirely inside the United States.",
+      "The city of Chicago sits on its south-west shore.",
+      "It is the largest lake that lies wholly in one country."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Lake Tanganyika",
+     "value": "32,600 km²",
+     "facts": [
+      "It is in East Africa, shared by Tanzania, Congo, Burundi and Zambia.",
+      "It is the longest freshwater lake in the world, about 670 km long.",
+      "It is the second deepest lake on Earth."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Lake Baikal",
+     "value": "31,500 km²",
+     "facts": [
+      "It is in Siberia, in Russia.",
+      "It is the deepest lake in the world, at about 1,640 metres.",
+      "It holds about a fifth of the world's unfrozen fresh surface water.",
+      "It is home to the nerpa, one of the only freshwater seals."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Great Bear Lake",
+     "value": "31,000 km²",
+     "facts": [
+      "It is in Canada's Northwest Territories.",
+      "It is the largest lake entirely inside Canada.",
+      "The Arctic Circle runs across it, and it is frozen for much of the year."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Lake Malawi",
+     "value": "29,500 km²",
+     "facts": [
+      "It is in south-east Africa, shared by Malawi, Mozambique and Tanzania.",
+      "It has more kinds of fish than any other lake in the world.",
+      "In Tanzania and Mozambique it is called Lake Nyasa."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Great Slave Lake",
+     "value": "27,000 km²",
+     "facts": [
+      "It is in Canada's Northwest Territories.",
+      "It is the deepest lake in North America, over 600 metres deep.",
+      "In winter an ice road is built across its frozen surface."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Longest rivers",
+   "category": "The Earth",
+   "colour": "green",
+   "measure": "Length of the whole river system, km",
+   "note": "Source: Wikipedia, List of river systems by length. Lengths vary widely between sources.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Nile",
+     "value": "6,650 km",
+     "facts": [
+      "It flows north through north-east Africa into the Mediterranean Sea.",
+      "Its two main branches, the White Nile and Blue Nile, meet in Sudan.",
+      "Some studies claim the Amazon is longer, so the title is disputed."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Amazon",
+     "value": "6,400 km",
+     "facts": [
+      "It flows east across South America, mostly through Brazil.",
+      "It carries more water than any other river, about a fifth of all river water.",
+      "No bridge crosses the main river anywhere along its length.",
+      "Some measurements make it longer than the Nile."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Yangtze",
+     "value": "6,300 km",
+     "facts": [
+      "It flows east across China to the sea near Shanghai.",
+      "It is the longest river in Asia and the longest in a single country.",
+      "The Three Gorges Dam on it is the world's largest power station."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Mississippi–Missouri",
+     "value": "6,275 km",
+     "facts": [
+      "It flows south through the United States into the Gulf of Mexico.",
+      "The Missouri branch is slightly longer than the Mississippi itself.",
+      "It drains all or part of 31 US states and two Canadian provinces."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Yenisei",
+     "value": "5,539 km",
+     "facts": [
+      "It flows north from Mongolia through Siberia to the Arctic Ocean.",
+      "Its system includes Lake Baikal.",
+      "It carries more water to the Arctic Ocean than any other river."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Yellow River",
+     "value": "5,464 km",
+     "facts": [
+      "It flows east across northern China to the Bohai Sea.",
+      "It is named after the yellow mud it carries.",
+      "It is called the cradle of Chinese civilisation.",
+      "Its deadly floods earned it the nickname China's Sorrow."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Ob–Irtysh",
+     "value": "5,410 km",
+     "facts": [
+      "It flows from China and Kazakhstan north through Siberia.",
+      "It ends in the Gulf of Ob, one of the world's longest river mouths.",
+      "The Irtysh branch rises in the Altai Mountains of China."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Paraná",
+     "value": "4,880 km",
+     "facts": [
+      "It flows south through Brazil, Paraguay and Argentina.",
+      "This length includes the Río de la Plata, the wide estuary at its mouth.",
+      "The giant Itaipu Dam stands on it, on the Brazil–Paraguay border."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Congo",
+     "value": "4,700 km",
+     "facts": [
+      "It flows through central Africa into the Atlantic Ocean.",
+      "It is the deepest river in the world, over 220 metres in places.",
+      "It crosses the equator twice.",
+      "Only the Amazon carries more water."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Amur",
+     "value": "4,444 km",
+     "facts": [
+      "It flows through north-east Asia into the Pacific.",
+      "For a long stretch it forms the border between Russia and China.",
+      "In Chinese it is called the Black Dragon River.",
+      "Rare Amur tigers live in the forests near it."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Largest islands",
+   "category": "The Earth",
+   "colour": "green",
+   "measure": "Area, km² (Australia is a continent, so is not counted)",
+   "note": "Source: Wikipedia, List of islands by area.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Greenland",
+     "value": "2,130,800 km²",
+     "facts": [
+      "It lies between the North Atlantic and Arctic Oceans and belongs to Denmark.",
+      "About four-fifths of it is covered by an ice sheet.",
+      "In places the ice is over 3 km thick.",
+      "Only about 56,000 people live there."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "New Guinea",
+     "value": "785,753 km²",
+     "facts": [
+      "It is north of Australia, shared by Indonesia and Papua New Guinea.",
+      "Papua New Guinea alone has over 800 languages.",
+      "Its highest peak, Puncak Jaya, is the highest island mountain in the world."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Borneo",
+     "value": "743,330 km²",
+     "facts": [
+      "It is in South-East Asia, shared by Indonesia, Malaysia and Brunei.",
+      "It is the only island split between three countries.",
+      "Wild orangutans live only here and on Sumatra."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Madagascar",
+     "value": "587,041 km²",
+     "facts": [
+      "It lies in the Indian Ocean, off the south-east coast of Africa.",
+      "About 90 per cent of its wildlife lives nowhere else on Earth.",
+      "It is the only natural home of lemurs."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Baffin Island",
+     "value": "507,451 km²",
+     "facts": [
+      "It is in the Canadian Arctic, in the territory of Nunavut.",
+      "It is the largest island in Canada.",
+      "Iqaluit, the capital of Nunavut, is on Baffin Island.",
+      "Most of its people are Inuit."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Sumatra",
+     "value": "443,066 km²",
+     "facts": [
+      "It is in western Indonesia, and the equator runs across it.",
+      "Lake Toba on Sumatra fills the crater of a giant ancient volcano.",
+      "It is one of the last homes of wild tigers, rhinos and orangutans together."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Honshu",
+     "value": "227,960 km²",
+     "facts": [
+      "It is the main island of Japan.",
+      "Tokyo and Mount Fuji are both on Honshu.",
+      "It is the second most populous island in the world, after Java."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Victoria Island",
+     "value": "217,291 km²",
+     "facts": [
+      "It is in the Canadian Arctic, shared by Nunavut and the Northwest Territories.",
+      "It is bigger than Great Britain but has only about 2,000 people.",
+      "It has a tiny island in a lake on an island in a lake on Victoria Island."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Great Britain",
+     "value": "209,331 km²",
+     "facts": [
+      "It is off north-west Europe and holds England, Scotland and Wales.",
+      "It is the largest island in Europe.",
+      "It is the third most populous island in the world.",
+      "Since 1994 the Channel Tunnel has linked it to France."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Ellesmere Island",
+     "value": "196,236 km²",
+     "facts": [
+      "It is the most northerly island of Canada, in Nunavut.",
+      "Alert, on Ellesmere, is the most northerly lived-in place on Earth.",
+      "Fewer than 200 people live on the whole island."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Largest deserts",
+   "category": "The Earth",
+   "colour": "green",
+   "measure": "Area, km². Includes cold polar deserts: a desert is any place with very little rain or snow",
+   "note": "Source: Wikipedia, List of deserts by area. Desert borders are hard to define, so areas vary.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Antarctic Desert",
+     "value": "14.2m km²",
+     "facts": [
+      "It covers the whole continent of Antarctica, around the South Pole.",
+      "It counts as a desert because so little snow falls there each year.",
+      "Its ice holds about 70 per cent of the world's fresh water.",
+      "Vostok Station recorded the coldest air ever measured, minus 89.2 °C."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Arctic Desert",
+     "value": "13.9m km²",
+     "facts": [
+      "It covers the far north of Alaska, Canada, Greenland, Russia and Scandinavia.",
+      "Much of it gets less rain and snow than many hot deserts.",
+      "Polar bears and Arctic foxes live there."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Sahara",
+     "value": "9.2m km²",
+     "facts": [
+      "It stretches across North Africa, from the Atlantic to the Red Sea.",
+      "It is the largest hot desert in the world, about the size of the United States.",
+      "Only about a quarter of it is sand dunes.",
+      "About 6,000 years ago much of it was green, with lakes and grassland."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Great Australian Desert",
+     "value": "2.7m km²",
+     "facts": [
+      "This name groups Australia's dry interior deserts together.",
+      "It includes the Great Victoria, Great Sandy and Simpson Deserts.",
+      "Uluru, the giant red rock, rises from Australia's dry centre."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Arabian Desert",
+     "value": "2.33m km²",
+     "facts": [
+      "It covers most of the Arabian Peninsula in Western Asia.",
+      "It contains the Empty Quarter, the largest unbroken sand desert on Earth.",
+      "Some of the world's biggest oil fields lie beneath it."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Gobi",
+     "value": "1.3m km²",
+     "facts": [
+      "It lies in northern China and southern Mongolia.",
+      "It is a cold desert where winter can drop to minus 40 °C.",
+      "Most of it is bare rock and gravel rather than sand.",
+      "Some of the first known dinosaur eggs were found there in 1923."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Kalahari",
+     "value": "900,000 km²",
+     "facts": [
+      "It is in southern Africa, mostly in Botswana, Namibia and South Africa.",
+      "It gets more rain than most deserts and is partly covered in grass.",
+      "The San people have lived there for thousands of years."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Patagonian Desert",
+     "value": "673,000 km²",
+     "facts": [
+      "It is in southern Argentina, with a small part in Chile.",
+      "It is the largest desert in the Americas.",
+      "It is dry because the Andes mountains block rain from the Pacific.",
+      "It is a cold, windy desert grazed by sheep."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Syrian Desert",
+     "value": "500,000 km²",
+     "facts": [
+      "It spreads across Syria, Jordan, Iraq and Saudi Arabia.",
+      "Most of it is flat, stony ground rather than sand.",
+      "The ancient city of Palmyra grew up at an oasis on its edge."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Great Basin Desert",
+     "value": "492,000 km²",
+     "facts": [
+      "It is in the western United States, mostly in Nevada and Utah.",
+      "It is the largest desert in the United States.",
+      "It is a cold desert where most of the yearly rain falls as snow.",
+      "Its bristlecone pines are among the oldest living trees, nearly 5,000 years old."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Largest cities",
+   "category": "The Earth",
+   "colour": "green",
+   "measure": "Population of the whole urban area, 2025",
+   "note": "Source: UN World Urbanization Prospects 2025 (published November 2025). Its new method counts whole urban areas.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Jakarta",
+     "value": "41.9m",
+     "facts": [
+      "It is the capital of Indonesia, on the island of Java.",
+      "The UN's new 2025 method moved it from 33rd to 1st place.",
+      "Parts of the city are sinking by several centimetres a year.",
+      "Indonesia is building a new capital, Nusantara, on the island of Borneo."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Dhaka",
+     "value": "36.6m",
+     "facts": [
+      "It is the capital of Bangladesh, on the Buriganga River.",
+      "The UN expects it to become the world's largest city by 2050.",
+      "It is one of the most crowded cities on Earth."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Tokyo",
+     "value": "33.4m",
+     "facts": [
+      "It is the capital of Japan, on the island of Honshu.",
+      "It was ranked the world's largest city in the UN's previous 2018 report.",
+      "The UN expects its population to shrink to about 31 million by 2050."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Delhi",
+     "value": "30.2m",
+     "facts": [
+      "It is in northern India and includes the capital, New Delhi.",
+      "It is the largest city in India.",
+      "It sits on the banks of the Yamuna River."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Shanghai",
+     "value": "29.6m",
+     "facts": [
+      "It is on China's east coast, where the Yangtze reaches the sea.",
+      "It is the largest city in China.",
+      "Its port is the busiest container port in the world."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Guangzhou",
+     "value": "27.6m",
+     "facts": [
+      "It is in southern China, on the Pearl River.",
+      "It was once known in English as Canton.",
+      "It hosts the Canton Fair, one of the world's biggest trade fairs."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Cairo",
+     "value": "25.6m",
+     "facts": [
+      "It is the capital of Egypt, on the River Nile.",
+      "It is the only city in the top 10 outside Asia.",
+      "The Pyramids of Giza stand on its western edge."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Manila",
+     "value": "24.7m",
+     "facts": [
+      "It is the capital of the Philippines, on the island of Luzon.",
+      "This figure covers the whole urban area, not just the old city.",
+      "The old city of Manila is one of the most crowded places on Earth."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Kolkata",
+     "value": "22.5m",
+     "facts": [
+      "It is in eastern India, on the Hooghly River.",
+      "It was the capital of British India until 1911.",
+      "Its Howrah Bridge is one of the busiest bridges in the world."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Seoul",
+     "value": "22.5m",
+     "facts": [
+      "It is the capital of South Korea.",
+      "It ranks just behind Kolkata once the figures are not rounded.",
+      "Like Tokyo, its population is expected to fall by 2050."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Largest moons",
+   "category": "Space",
+   "colour": "purple",
+   "measure": "Mean diameter, kilometres",
+   "note": "Source: NASA and Wikipedia, List of natural satellites.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Ganymede",
+     "value": "5,268 km",
+     "facts": [
+      "It orbits Jupiter and is the biggest moon in the Solar System.",
+      "It is wider than the planet Mercury.",
+      "It is the only moon known to have its own magnetic field.",
+      "Galileo discovered it in 1610."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Titan",
+     "value": "5,150 km",
+     "facts": [
+      "It is the largest moon of Saturn.",
+      "It is the only moon with a thick atmosphere.",
+      "It has lakes and seas of liquid methane, not water.",
+      "The Huygens probe landed on it in 2005."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Callisto",
+     "value": "4,821 km",
+     "facts": [
+      "It is Jupiter's second-largest moon.",
+      "It is almost exactly as wide as the planet Mercury.",
+      "Its surface is one of the most heavily cratered in the Solar System.",
+      "Galileo discovered it in 1610."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Io",
+     "value": "3,643 km",
+     "facts": [
+      "It is the closest of Jupiter's four big moons.",
+      "It is the most volcanic place in the Solar System.",
+      "Jupiter's gravity squeezes it, heating its insides.",
+      "Some of its volcanic plumes rise hundreds of kilometres high."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "The Moon",
+     "value": "3,475 km",
+     "facts": [
+      "It is Earth's only natural moon.",
+      "It is about a quarter as wide as Earth.",
+      "Twelve astronauts walked on it between 1969 and 1972.",
+      "It drifts about 3.8 cm further from Earth every year."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Europa",
+     "value": "3,122 km",
+     "facts": [
+      "It is the smallest of Jupiter's four big moons.",
+      "A salty ocean is thought to lie under its icy crust.",
+      "That ocean may hold twice as much water as all Earth's oceans.",
+      "NASA's Europa Clipper probe is due to reach it in 2030."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Triton",
+     "value": "2,707 km",
+     "facts": [
+      "It is Neptune's largest moon.",
+      "It is the only big moon that orbits backwards.",
+      "It was probably a dwarf planet captured by Neptune's gravity.",
+      "Voyager 2 saw geysers on its frozen surface in 1989."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Titania",
+     "value": "1,577 km",
+     "facts": [
+      "It is the largest moon of Uranus.",
+      "William Herschel discovered it in 1787.",
+      "It is named after the fairy queen in A Midsummer Night's Dream.",
+      "Only one spacecraft, Voyager 2, has ever flown past it."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Rhea",
+     "value": "1,527 km",
+     "facts": [
+      "It is Saturn's second-largest moon.",
+      "It is made mostly of water ice.",
+      "Giovanni Cassini discovered it in 1672.",
+      "The Cassini probe found a very thin oxygen atmosphere around it."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Oberon",
+     "value": "1,523 km",
+     "facts": [
+      "It is the second-largest moon of Uranus.",
+      "William Herschel discovered it in 1787, the same day as Titania.",
+      "It is named after the fairy king in A Midsummer Night's Dream.",
+      "Its old surface is covered in craters."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Brightest stars",
+   "category": "Space",
+   "colour": "purple",
+   "measure": "Apparent magnitude, how bright it looks from Earth. Lower numbers are brighter.",
+   "note": "Source: Wikipedia, List of brightest stars. Excludes the Sun. Alpha Centauri counted as one star.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Sirius",
+     "value": "mag −1.46",
+     "facts": [
+      "It is in the constellation Canis Major and is called the Dog Star.",
+      "It is about 8.6 light years away, one of our nearest stars.",
+      "It has a tiny white dwarf partner called Sirius B.",
+      "Ancient Egyptians used its rising to predict the Nile flood."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Canopus",
+     "value": "mag −0.74",
+     "facts": [
+      "It is in the southern constellation Carina.",
+      "It never rises above the horizon in the UK.",
+      "It is about 310 light years away, much further than Sirius.",
+      "Spacecraft have used it as a guide star for navigation."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Alpha Centauri",
+     "value": "mag −0.27",
+     "facts": [
+      "It is in the southern constellation Centaurus.",
+      "It is the nearest star system to the Sun, about 4.4 light years away.",
+      "It is really two Sun-like stars that look like one to the eye.",
+      "A third, faint star, Proxima Centauri, is the Sun's closest neighbour."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Arcturus",
+     "value": "mag −0.05",
+     "facts": [
+      "It is in the constellation Boötes.",
+      "It is the brightest star in the northern half of the sky.",
+      "It is an orange giant about 37 light years away.",
+      "Follow the curve of the Plough's handle to find it."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Vega",
+     "value": "mag 0.03",
+     "facts": [
+      "It is in the constellation Lyra.",
+      "It is one of the three stars of the Summer Triangle.",
+      "It was the first star after the Sun to be photographed, in 1850.",
+      "In about 12,000 years it will be the Pole Star."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Capella",
+     "value": "mag 0.08",
+     "facts": [
+      "It is in the constellation Auriga.",
+      "It looks like one star but is really four.",
+      "It shines high overhead on UK winter evenings.",
+      "Its name means little she-goat in Latin."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Rigel",
+     "value": "mag 0.13",
+     "facts": [
+      "It marks the foot of Orion, the hunter.",
+      "It is a blue supergiant hundreds of light years away.",
+      "It gives out tens of thousands of times more light than the Sun.",
+      "It is usually brighter than Betelgeuse, Orion's other famous star."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Procyon",
+     "value": "mag 0.34",
+     "facts": [
+      "It is in the small constellation Canis Minor.",
+      "It is only about 11.5 light years away.",
+      "Its name means before the dog, as it rises just before Sirius.",
+      "Like Sirius, it has a faint white dwarf partner."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Achernar",
+     "value": "mag 0.46",
+     "facts": [
+      "It marks the end of the river constellation Eridanus.",
+      "It cannot be seen from the UK.",
+      "It spins so fast that it bulges out at its middle.",
+      "It is about 140 light years away."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Betelgeuse",
+     "value": "mag 0.50",
+     "facts": [
+      "It is the red star on Orion's shoulder.",
+      "Its brightness changes, so its place in the list moves about.",
+      "Placed where the Sun is, it would swallow the orbit of Mars.",
+      "It dimmed sharply in 2019 and 2020, then recovered."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Largest economies",
+   "category": "People & places",
+   "colour": "blue",
+   "measure": "Nominal GDP for 2026, US dollars (tn = trillion)",
+   "note": "Source: IMF World Economic Outlook, October 2026, estimates for 2026.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "United States",
+     "value": "$32.64tn",
+     "facts": [
+      "It has been the world's biggest economy since the late 1800s.",
+      "About four-fifths of its output comes from services.",
+      "The US dollar is the main currency for world trade.",
+      "It produces about a quarter of the world's output."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "China",
+     "value": "$21.55tn",
+     "facts": [
+      "It overtook Japan to become second largest in 2010.",
+      "It is the world's biggest manufacturer and exporter of goods.",
+      "Adjusted for local prices, the IMF ranks it first.",
+      "Its economy has grown more than fifty-fold since 1990."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Germany",
+     "value": "$5.47tn",
+     "facts": [
+      "It is the largest economy in Europe.",
+      "It is famous for cars, machinery and chemicals.",
+      "It passed Japan to become third largest in 2023.",
+      "Small family firms, called the Mittelstand, are its backbone."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Japan",
+     "value": "$4.34tn",
+     "facts": [
+      "It was the world's second-largest economy from 1968 to 2010.",
+      "A weak yen has shrunk its size in US dollars.",
+      "Toyota, the world's biggest carmaker by sales, is Japanese.",
+      "The IMF expects the UK and India to pass it in 2027."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "United Kingdom",
+     "value": "$4.27tn",
+     "facts": [
+      "Services, led by finance in London, make up about four-fifths of output.",
+      "The Industrial Revolution began here in the 1700s.",
+      "The pound is the oldest currency still in use.",
+      "It is the second-largest economy in Europe."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "India",
+     "value": "$4.06tn",
+     "facts": [
+      "It has been the world's most populous country since 2023.",
+      "It is the fastest-growing big economy, at about 7% in 2026.",
+      "Adjusted for local prices, it ranks third in the world.",
+      "A weaker rupee has held back its size in dollars."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "France",
+     "value": "$3.55tn",
+     "facts": [
+      "It is the third-largest economy in Europe.",
+      "It leads the world in luxury goods, such as fashion and perfume.",
+      "Airbus, the plane maker, is based in Toulouse.",
+      "Most of its electricity comes from nuclear power."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Russia",
+     "value": "$2.86tn",
+     "facts": [
+      "It is the largest country in the world by land area.",
+      "Oil and gas are its biggest exports.",
+      "It has faced heavy Western sanctions since 2022.",
+      "It is one of the world's largest wheat exporters."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Italy",
+     "value": "$2.70tn",
+     "facts": [
+      "It is the third-largest economy in the eurozone.",
+      "It is known for fashion, food, design and sports cars.",
+      "It is the second-biggest manufacturer in the EU, after Germany.",
+      "Its north is much richer than its south."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Brazil",
+     "value": "$2.65tn",
+     "facts": [
+      "It is the largest economy in Latin America.",
+      "It is the world's biggest producer of coffee.",
+      "It also leads the world in growing soya beans.",
+      "The Amazon rainforest covers much of its land."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Most spoken languages",
+   "category": "People & places",
+   "colour": "blue",
+   "measure": "Total speakers, first and second language",
+   "note": "Source: Ethnologue, 2026 edition. Arabic means Standard Arabic. Figures are estimates.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "English",
+     "value": "1.49bn",
+     "facts": [
+      "About three in four speakers learned it as a second language.",
+      "It is the main language of science, business and the internet.",
+      "Pilots and air traffic controllers use it around the world.",
+      "It has only about 372 million native speakers."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Mandarin Chinese",
+     "value": "1.18bn",
+     "facts": [
+      "It is the main language of China and Taiwan.",
+      "It has more native speakers than any other language, nearly 1 billion.",
+      "It uses tones, so a change of pitch changes a word's meaning.",
+      "Reading a newspaper needs about 3,000 Chinese characters."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Hindi",
+     "value": "611m",
+     "facts": [
+      "It is spoken mainly in northern India.",
+      "It is written in the Devanagari script.",
+      "Spoken Hindi and Urdu are so close that speakers understand each other.",
+      "English took the words shampoo, jungle and bungalow from Hindi."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Spanish",
+     "value": "561m",
+     "facts": [
+      "It is the official language of 20 countries.",
+      "Mexico has more Spanish speakers than any other country.",
+      "It has the second-most native speakers after Mandarin.",
+      "Questions start with an upside-down question mark."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Arabic",
+     "value": "335m",
+     "facts": [
+      "Standard Arabic is used across the Middle East and North Africa.",
+      "People learn it alongside their own local spoken Arabic.",
+      "It is written from right to left.",
+      "It is the language of the Quran."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "French",
+     "value": "334m",
+     "facts": [
+      "It is spoken on five continents.",
+      "Most people who use French every day now live in Africa.",
+      "Kinshasa, in Congo, is the largest French-speaking city.",
+      "Nearly a third of English words come from French."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Bengali",
+     "value": "274m",
+     "facts": [
+      "It is spoken in Bangladesh and the Indian state of West Bengal.",
+      "Its poet Rabindranath Tagore won the Nobel Prize in 1913.",
+      "Tagore wrote the national anthems of both India and Bangladesh.",
+      "International Mother Language Day honours a 1952 Bengali language protest."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Portuguese",
+     "value": "269m",
+     "facts": [
+      "It is an official language in nine countries on four continents.",
+      "About four in five speakers live in Brazil.",
+      "It is the most spoken language in the Southern Hemisphere.",
+      "It spread across the world with Portuguese sailors in the 1500s."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Indonesian",
+     "value": "255m",
+     "facts": [
+      "It is the national language of Indonesia.",
+      "Most speakers learn it as a second language.",
+      "It is a standard form of Malay.",
+      "It unites a country with more than 700 local languages."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Urdu",
+     "value": "246m",
+     "facts": [
+      "It is the national language of Pakistan and is also used in India.",
+      "Only a minority of Pakistanis speak it as a first language.",
+      "It is written from right to left in a flowing script.",
+      "Spoken Urdu is very close to Hindi."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Most visited countries",
+   "category": "People & places",
+   "colour": "blue",
+   "measure": "International tourist arrivals in 2024",
+   "note": "Source: UN Tourism, 2024 (latest full year). UK and German figures are estimates.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "France",
+     "value": "102.0m",
+     "facts": [
+      "It has been the world's most visited country for decades.",
+      "Paris hosted the Olympic and Paralympic Games in 2024.",
+      "The Louvre in Paris is the world's most visited museum.",
+      "It welcomed more visitors than its own population of about 68 million."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Spain",
+     "value": "93.8m",
+     "facts": [
+      "2024 was a record year for Spanish tourism.",
+      "British visitors are its biggest group of tourists.",
+      "Beach resorts and islands draw the most visitors.",
+      "Some cities, like Barcelona, have protested against too many tourists."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "United States",
+     "value": "72.4m",
+     "facts": [
+      "Most of its visitors come from Canada and Mexico.",
+      "It earns more money from tourists than any other country.",
+      "New York City is its most visited city.",
+      "It has 63 national parks, from Yellowstone to the Grand Canyon."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Türkiye",
+     "value": "60.6m",
+     "facts": [
+      "Istanbul, its largest city, sits on two continents.",
+      "The resort of Antalya is a top beach destination.",
+      "Hagia Sophia in Istanbul is nearly 1,500 years old.",
+      "Its tourist numbers have grown fast since 2020."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Italy",
+     "value": "57.7m",
+     "facts": [
+      "It is home to Rome, Venice and Florence.",
+      "It has more UNESCO World Heritage Sites than almost any other country.",
+      "Venice began charging some day visitors an entry fee in 2024.",
+      "The Colosseum in Rome is nearly 2,000 years old."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Mexico",
+     "value": "45.0m",
+     "facts": [
+      "Most of its visitors come from the United States.",
+      "Cancún is its most popular beach resort.",
+      "The Mayan pyramid at Chichén Itzá is one of the New Seven Wonders.",
+      "It is the most visited country in Latin America."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "United Kingdom",
+     "value": "41.8m",
+     "facts": [
+      "London is one of the world's most visited cities.",
+      "The British Museum is its most visited attraction.",
+      "Its 2024 figure is an estimate, so its exact place may change.",
+      "Americans are among its biggest-spending visitors."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Germany",
+     "value": "37.5m",
+     "facts": [
+      "Berlin, Munich and the Rhine valley are major draws.",
+      "Neuschwanstein Castle helped inspire Disney's Sleeping Beauty castle.",
+      "Munich's Oktoberfest is the world's largest beer festival.",
+      "It hosted the Euro 2024 football championship."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Japan",
+     "value": "36.9m",
+     "facts": [
+      "2024 was a record year for visitors to Japan.",
+      "A weak yen made trips cheaper for foreign tourists.",
+      "Kyoto and Mount Fuji are among its top sights.",
+      "Visitor numbers rose again in 2025, to about 43 million."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Greece",
+     "value": "36.0m",
+     "facts": [
+      "It gets more than three times its population in visitors each year.",
+      "The Acropolis in Athens is its most famous sight.",
+      "It has around 6,000 islands, but only about 200 have people.",
+      "Santorini and Mykonos are among its busiest islands."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Tallest buildings",
+   "category": "People & places",
+   "colour": "blue",
+   "measure": "Architectural height including spires, metres, completed buildings",
+   "note": "Source: Wikipedia, List of tallest buildings, as of December 2026.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Burj Khalifa",
+     "value": "828 m",
+     "facts": [
+      "It stands in Dubai, in the United Arab Emirates.",
+      "It has been the world's tallest building since it opened in 2010.",
+      "It has 163 floors above ground.",
+      "Its tip can be seen from about 95 km away."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Merdeka 118",
+     "value": "679 m",
+     "facts": [
+      "It stands in Kuala Lumpur, Malaysia.",
+      "It was completed in 2023.",
+      "It is named after the stadium where Malaysia declared independence in 1957.",
+      "Its tall spire makes up much of its height."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Shanghai Tower",
+     "value": "632 m",
+     "facts": [
+      "It stands in Shanghai, China.",
+      "It was completed in 2015 and is China's tallest building.",
+      "Its shape twists as it rises to cut wind forces.",
+      "Its lifts are among the fastest in the world."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Makkah Clock Tower",
+     "value": "601 m",
+     "facts": [
+      "It stands in Mecca, Saudi Arabia, beside the Great Mosque.",
+      "It was completed in 2012 and houses a giant hotel.",
+      "Its four clock faces are the largest in the world, 43 m across.",
+      "It is also called the Abraj Al-Bait Tower."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Ping An Finance Centre",
+     "value": "599 m",
+     "facts": [
+      "It stands in Shenzhen, China.",
+      "It was completed in 2017.",
+      "A planned spire was dropped, or it would have been 660 m tall.",
+      "Its outside is clad in stainless steel to resist salty sea air."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Lotte World Tower",
+     "value": "555 m",
+     "facts": [
+      "It stands in Seoul, South Korea.",
+      "It was completed in 2017 and has 123 floors.",
+      "It is the tallest building in South Korea.",
+      "It has a glass-floored viewing deck near the top."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "One World Trade Center",
+     "value": "541 m",
+     "facts": [
+      "It stands in New York City, near the site of the Twin Towers.",
+      "It was completed in 2014.",
+      "It is 1,776 feet tall, after the year of US independence.",
+      "It is the tallest building in the Western Hemisphere."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Guangzhou CTF Finance Centre",
+     "value": "530 m",
+     "facts": [
+      "It stands in Guangzhou, southern China.",
+      "It was completed in 2016.",
+      "Its lifts can travel at about 75 km per hour.",
+      "It is exactly the same height as its twin in Tianjin."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Tianjin CTF Finance Centre",
+     "value": "530 m",
+     "facts": [
+      "It stands in Tianjin, northern China.",
+      "It was completed in 2019.",
+      "It was built by the same developer as the Guangzhou tower.",
+      "Its curved shape helps it cope with strong winds."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "CITIC Tower",
+     "value": "528 m",
+     "facts": [
+      "It stands in Beijing, China, and is the city's tallest building.",
+      "It was completed in 2018.",
+      "It is nicknamed China Zun, after an ancient bronze wine vessel.",
+      "Its shape is narrow in the middle and wider at the top."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Largest empires",
+   "category": "History",
+   "colour": "indigo",
+   "measure": "Largest land area controlled at its peak, million km²",
+   "note": "Source: Wikipedia, List of largest empires. Estimates vary between historians.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "British Empire",
+     "value": "35.5m km²",
+     "facts": [
+      "It peaked in 1920, just after the First World War.",
+      "It covered about a quarter of the world's land.",
+      "It was called the empire on which the sun never sets.",
+      "Most of its colonies became independent after 1945."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Mongol Empire",
+     "value": "24.0m km²",
+     "facts": [
+      "Genghis Khan founded it in 1206.",
+      "It was the largest empire with all its land joined together.",
+      "It stretched from Korea to Eastern Europe.",
+      "It split into four separate khanates after 1260."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Russian Empire",
+     "value": "22.8m km²",
+     "facts": [
+      "It reached its largest size around 1895.",
+      "It stretched from the Baltic Sea to the Pacific Ocean.",
+      "The Romanov family ruled it for about 300 years.",
+      "It ended with the Russian Revolution of 1917."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Qing dynasty",
+     "value": "14.7m km²",
+     "facts": [
+      "It was China's last imperial dynasty, from 1644 to 1912.",
+      "Its rulers were Manchus from the north-east.",
+      "It peaked around 1790, including Mongolia, Tibet and Taiwan.",
+      "The last emperor, Puyi, gave up the throne as a child in 1912."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Spanish Empire",
+     "value": "13.7m km²",
+     "facts": [
+      "It peaked around 1810.",
+      "It ruled much of South and Central America.",
+      "It also held the Philippines in Asia.",
+      "Silver from its American mines flowed around the world."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "French colonial empire",
+     "value": "11.5m km²",
+     "facts": [
+      "This was France's second colonial empire, at its peak in 1920.",
+      "It covered much of North and West Africa.",
+      "It also ruled parts of South-East Asia, called Indochina.",
+      "Most of its colonies became independent in the 1950s and 1960s."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Abbasid Caliphate",
+     "value": "11.1m km²",
+     "facts": [
+      "It took power in 750 by overthrowing the Umayyads.",
+      "It built Baghdad as its capital from 762.",
+      "Its scholars led a golden age of science and maths.",
+      "It fell when the Mongols sacked Baghdad in 1258."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Umayyad Caliphate",
+     "value": "11.1m km²",
+     "facts": [
+      "It ruled from Damascus, in today's Syria.",
+      "It peaked around 720.",
+      "It stretched from Spain and Portugal to Central Asia.",
+      "Its rulers built the Dome of the Rock in Jerusalem."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Yuan dynasty",
+     "value": "11.0m km²",
+     "facts": [
+      "It was founded by Kublai Khan, grandson of Genghis Khan.",
+      "It was a Mongol-led dynasty that ruled China.",
+      "Its capital stood where Beijing is today.",
+      "The Ming dynasty replaced it in 1368."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Portuguese Empire",
+     "value": "10.4m km²",
+     "facts": [
+      "It peaked around 1820, when it still included Brazil.",
+      "It was one of the first global empires.",
+      "Vasco da Gama opened its sea route to India in 1498.",
+      "It lasted almost 600 years, until Macau was handed to China in 1999."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Highest-grossing films",
+   "category": "Culture",
+   "colour": "pink",
+   "measure": "Worldwide box office, US dollars, not adjusted for inflation",
+   "note": "Source: Wikipedia and Box Office Mojo, as of December 2026. Totals include re-releases.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Avengers: Endgame (2019)",
+     "value": "$2.93bn",
+     "facts": [
+      "Marvel superhero film that ended the 22-film Infinity Saga.",
+      "An 'Encore' re-release with new scenes put it back on top in October 2026.",
+      "It first took the record in 2019, but Avatar won it back in 2021."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Avatar (2009)",
+     "value": "$2.92bn",
+     "facts": [
+      "James Cameron's 3D science fiction film, set on the alien moon Pandora.",
+      "It was the first film ever to earn more than $2 billion.",
+      "It held the all-time record for most of the years from 2010 to 2026."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Spider-Man: Brand New Day (2026)",
+     "value": "$2.53bn",
+     "facts": [
+      "Tom Holland's fourth solo Spider-Man film, released in summer 2026.",
+      "It had the biggest opening weekend ever in North America, about $360 million.",
+      "It is one of only three superhero films to earn over $2 billion.",
+      "It is now the highest-grossing film ever in the US and Canada."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Avatar: The Way of Water (2022)",
+     "value": "$2.33bn",
+     "facts": [
+      "James Cameron's sequel arrived 13 years after the first Avatar.",
+      "Much of the story takes place in Pandora's oceans.",
+      "Actors performed many scenes underwater for motion capture."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Ne Zha 2 (2025)",
+     "value": "$2.27bn",
+     "facts": [
+      "Chinese animated film based on the myth of the boy god Nezha.",
+      "It is the highest-grossing animated film of all time.",
+      "Almost all of its money came from cinemas in China."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Titanic (1997)",
+     "value": "$2.26bn",
+     "facts": [
+      "James Cameron's love story set on the doomed 1912 ocean liner.",
+      "It held the all-time box office record for 12 years.",
+      "It won 11 Oscars, a joint record."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Star Wars: The Force Awakens (2015)",
+     "value": "$2.07bn",
+     "facts": [
+      "The seventh main Star Wars film, directed by J.J. Abrams.",
+      "It was the first Star Wars film made after Disney bought Lucasfilm.",
+      "Harrison Ford, Carrie Fisher and Mark Hamill returned to their old roles."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Avengers: Infinity War (2018)",
+     "value": "$2.05bn",
+     "facts": [
+      "Marvel film in which the Avengers try to stop the villain Thanos.",
+      "It was the first superhero film to earn over $2 billion.",
+      "It was filmed back to back with Avengers: Endgame."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Spider-Man: No Way Home (2021)",
+     "value": "$1.92bn",
+     "facts": [
+      "Tom Holland's third Spider-Man film, made by Sony and Marvel.",
+      "It brought back two earlier Spider-Man actors, Tobey Maguire and Andrew Garfield.",
+      "It became a huge hit during the Covid pandemic without a release in China."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Zootopia 2 (2025)",
+     "value": "$1.87bn",
+     "facts": [
+      "Disney animated sequel starring rabbit cop Judy Hopps and fox Nick Wilde.",
+      "In the UK the first film was called Zootropolis.",
+      "It passed Inside Out 2 as Hollywood's highest-grossing animated film."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Best-selling books",
+   "category": "Culture",
+   "colour": "pink",
+   "measure": "Estimated copies sold, single-volume books",
+   "note": "Source: Wikipedia, List of best-selling books. Excludes religious and political texts. Sales are rough estimates.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "A Tale of Two Cities",
+     "value": "200m sold",
+     "facts": [
+      "Novel by Charles Dickens, first published in 1859.",
+      "It is set in London and Paris during the French Revolution.",
+      "It opens with \"It was the best of times, it was the worst of times.\"",
+      "Its sales figure is often quoted but hard to prove."
+     ]
+    },
+    {
+     "rank": 1,
+     "name": "The Little Prince",
+     "value": "200m sold",
+     "facts": [
+      "Short French story by Antoine de Saint-Exupéry, first published in 1943.",
+      "A pilot stranded in the desert meets a boy from a tiny planet.",
+      "It is one of the most translated books in the world.",
+      "The author, himself a pilot, vanished on a flight in 1944."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Harry Potter and the Philosopher's Stone",
+     "value": "120m sold",
+     "facts": [
+      "First Harry Potter novel by J.K. Rowling, published in 1997.",
+      "Several publishers turned it down before Bloomsbury took it on.",
+      "In the US it is called Harry Potter and the Sorcerer's Stone."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "And Then There Were None",
+     "value": "100m sold",
+     "facts": [
+      "Mystery novel by Agatha Christie, published in 1939.",
+      "Ten strangers are trapped on an island off the Devon coast.",
+      "It is the best-selling crime novel of all time."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Dream of the Red Chamber",
+     "value": "100m sold",
+     "facts": [
+      "Chinese novel by Cao Xueqin, written in the 1700s.",
+      "It follows the rise and fall of a rich and powerful family.",
+      "It is one of China's Four Great Classical Novels.",
+      "Its study is so popular it has its own name, Redology."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "The Hobbit",
+     "value": "100m sold",
+     "facts": [
+      "Fantasy novel by J.R.R. Tolkien, published in 1937.",
+      "Bilbo Baggins joins 13 dwarves to win back treasure from a dragon.",
+      "The publisher's 10-year-old son read it first and said it should be printed."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Alice's Adventures in Wonderland",
+     "value": "100m sold",
+     "facts": [
+      "Children's novel by Lewis Carroll, published in 1865.",
+      "Carroll first told the story to young Alice Liddell on a boat trip in Oxford.",
+      "Carroll's real name was Charles Dodgson, and he taught maths at Oxford."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "The Lion, the Witch and the Wardrobe",
+     "value": "85m sold",
+     "facts": [
+      "Fantasy novel by C.S. Lewis, published in 1950.",
+      "Four children step through a wardrobe into the land of Narnia.",
+      "It was the first of seven Narnia books to be published."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "The Da Vinci Code",
+     "value": "80m sold",
+     "facts": [
+      "Thriller by Dan Brown, published in 2003.",
+      "Professor Robert Langdon solves a murder in the Louvre in Paris.",
+      "It became a 2006 film starring Tom Hanks."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Harry Potter and the Chamber of Secrets",
+     "value": "77m sold",
+     "facts": [
+      "Second Harry Potter novel by J.K. Rowling, published in 1998.",
+      "Harry and Ron fly to Hogwarts in a magic car.",
+      "It was made into a film in 2002."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Best-selling albums",
+   "category": "Culture",
+   "colour": "pink",
+   "measure": "Estimated copies sold worldwide",
+   "note": "Source: Wikipedia, List of best-selling albums. Sales are claimed figures and estimates vary widely.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Thriller",
+     "value": "70m sold",
+     "facts": [
+      "Album by Michael Jackson, released in 1982.",
+      "Seven of its nine songs became top 10 hits in the US.",
+      "It helped Jackson win a record eight Grammys in one night in 1984."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Back in Black",
+     "value": "50m sold",
+     "facts": [
+      "Album by Australian rock band AC/DC, released in 1980.",
+      "It was made just months after singer Bon Scott died.",
+      "The all-black cover was a sign of mourning for Scott."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "The Bodyguard",
+     "value": "45m sold",
+     "facts": [
+      "Soundtrack to the 1992 film starring Whitney Houston and Kevin Costner.",
+      "It features Houston's version of \"I Will Always Love You\".",
+      "Dolly Parton wrote that song in 1973.",
+      "It is the best-selling soundtrack album ever."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "The Dark Side of the Moon",
+     "value": "45m sold",
+     "facts": [
+      "Album by British rock band Pink Floyd, released in 1973.",
+      "It was recorded at Abbey Road Studios in London.",
+      "It spent more than 900 weeks on the US album chart.",
+      "Its cover shows light passing through a prism."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Their Greatest Hits (1971–1975)",
+     "value": "44m sold",
+     "facts": [
+      "Hits collection by the American rock band Eagles, released in 1976.",
+      "It is the best-selling album of all time in the US.",
+      "It was the first album ever to be certified platinum in the US."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Bat Out of Hell",
+     "value": "43m sold",
+     "facts": [
+      "Album by American singer Meat Loaf, released in 1977.",
+      "All its songs were written by Jim Steinman.",
+      "It is one of the longest-charting albums in UK history."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Saturday Night Fever",
+     "value": "40m sold",
+     "facts": [
+      "Soundtrack to the 1977 disco film starring John Travolta.",
+      "Most of its biggest songs are by the Bee Gees, including \"Stayin' Alive\".",
+      "It was the best-selling soundtrack until The Bodyguard."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Rumours",
+     "value": "40m sold",
+     "facts": [
+      "Album by the British-American band Fleetwood Mac, released in 1977.",
+      "It was made while couples in the band were breaking up.",
+      "It won the Grammy for Album of the Year."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Come On Over",
+     "value": "40m sold",
+     "facts": [
+      "Album by Canadian country-pop singer Shania Twain, released in 1997.",
+      "It includes \"You're Still the One\" and \"Man! I Feel Like a Woman!\".",
+      "It is the best-selling country album of all time."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Led Zeppelin IV",
+     "value": "37m sold",
+     "facts": [
+      "Fourth album by British rock band Led Zeppelin, released in 1971.",
+      "It includes \"Stairway to Heaven\", one of rock's most famous songs.",
+      "The cover has no title and no band name on it."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Best-selling music artists",
+   "category": "Culture",
+   "colour": "pink",
+   "measure": "Claimed record sales worldwide (albums, singles and more)",
+   "note": "Source: Wikipedia, List of best-selling music artists. Claimed figures vary between sources.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "The Beatles",
+     "value": "600m",
+     "facts": [
+      "Four-piece band from Liverpool, together from 1960 to 1970.",
+      "They had 20 number one hits in the US, more than any other act.",
+      "Their final song, \"Now and Then\", came out in 2023."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Elvis Presley",
+     "value": "500m",
+     "facts": [
+      "American singer known as the King of Rock and Roll.",
+      "He had 18 number one hits in the US.",
+      "His Memphis home, Graceland, is now a museum.",
+      "He died in 1977, aged just 42."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Michael Jackson",
+     "value": "500m",
+     "facts": [
+      "American singer known as the King of Pop.",
+      "He began singing with his brothers in the Jackson 5 as a young child.",
+      "His album Thriller is the best-selling album of all time."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Elton John",
+     "value": "300m",
+     "facts": [
+      "English singer and pianist, born Reginald Dwight in Pinner in 1947.",
+      "\"Candle in the Wind 1997\" is one of the best-selling singles ever.",
+      "He has won an Emmy, a Grammy, an Oscar and a Tony."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Queen",
+     "value": "300m",
+     "facts": [
+      "British rock band formed in London in 1970, fronted by Freddie Mercury.",
+      "\"Bohemian Rhapsody\" was Christmas number one in both 1975 and 1991.",
+      "Their Greatest Hits is the best-selling album ever in the UK."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Madonna",
+     "value": "300m",
+     "facts": [
+      "American singer known as the Queen of Pop.",
+      "She is often called the best-selling female artist of all time.",
+      "Her free 2024 show on Copacabana Beach drew about 1.6 million people."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Led Zeppelin",
+     "value": "300m",
+     "facts": [
+      "English rock band, together from 1968 to 1980.",
+      "They split up after drummer John Bonham died in 1980.",
+      "They reunited for one London concert in 2007."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Rihanna",
+     "value": "250m",
+     "facts": [
+      "Singer from Barbados, born in 1988.",
+      "Her hits include \"Umbrella\" and \"We Found Love\".",
+      "Her make-up brand, Fenty Beauty, made her a billionaire."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Pink Floyd",
+     "value": "250m",
+     "facts": [
+      "English rock band formed in London in 1965.",
+      "The Dark Side of the Moon is one of the best-selling albums ever.",
+      "Their 1979 album The Wall was also made into a film."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Eminem",
+     "value": "220m",
+     "facts": [
+      "American rapper from Detroit, real name Marshall Mathers.",
+      "\"Lose Yourself\" was the first rap song to win an Oscar.",
+      "He is one of the best-selling hip-hop artists of all time."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Best-selling video games",
+   "category": "Culture",
+   "colour": "pink",
+   "measure": "Copies sold or shipped, all platforms",
+   "note": "Source: Wikipedia, List of best-selling video games, and publisher figures, as of November 2026.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "Minecraft",
+     "value": "425m sold",
+     "facts": [
+      "Block-building game made by Swedish studio Mojang, released in 2011.",
+      "Microsoft bought Mojang in 2014 for $2.5 billion.",
+      "Microsoft announced the 425 million total in autumn 2026.",
+      "A Minecraft Movie came out in 2025."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Grand Theft Auto V",
+     "value": "235m sold",
+     "facts": [
+      "Crime game by Rockstar, set in a fake Los Angeles called Los Santos.",
+      "It came out in 2013 and has been released on three console generations.",
+      "It made $1 billion in its first three days.",
+      "Its sequel, GTA VI, finally came out in November 2026."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Tetris (EA)",
+     "value": "100m sold",
+     "facts": [
+      "Falling-block puzzle game first made in Moscow in 1984 by Alexey Pajitnov.",
+      "This figure counts EA's versions, mostly sold on mobile phones.",
+      "Counting every version, Tetris may have sold over 500 million."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "Red Dead Redemption 2",
+     "value": "89m sold",
+     "facts": [
+      "Western adventure by Rockstar, released in 2018.",
+      "You play outlaw Arthur Morgan in the American wild west of 1899.",
+      "It is a prequel to Red Dead Redemption from 2010."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "Wii Sports",
+     "value": "82.9m sold",
+     "facts": [
+      "Nintendo sports game released in 2006 for the Wii console.",
+      "It came free with the Wii in most countries.",
+      "Players swing the remote like a tennis racket, golf club or bowling ball."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Mario Kart 8 / Deluxe",
+     "value": "80.5m sold",
+     "facts": [
+      "Nintendo racing game, first on Wii U in 2014.",
+      "The Deluxe version for Switch came out in 2017.",
+      "It is the best-selling Switch game, with 72 million copies alone."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "PUBG: Battlegrounds",
+     "value": "75m sold",
+     "facts": [
+      "Battle royale shooter from South Korea, released in 2017.",
+      "Up to 100 players land on an island and fight to be the last alive.",
+      "It became free to play in 2022, so the count covers earlier paid copies."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Terraria",
+     "value": "70m sold",
+     "facts": [
+      "2D digging and building adventure, released in 2011.",
+      "It was made by Re-Logic, a small independent studio in the US.",
+      "It kept getting free updates for more than a decade."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "The Witcher 3: Wild Hunt",
+     "value": "65m sold",
+     "facts": [
+      "Fantasy role-playing game by Polish studio CD Projekt Red, released in 2015.",
+      "You play Geralt of Rivia, a monster hunter for hire.",
+      "It is based on novels by Polish author Andrzej Sapkowski."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Super Mario Bros.",
+     "value": "58m sold",
+     "facts": [
+      "Nintendo platform game released in 1985 for the NES console.",
+      "It was created by Shigeru Miyamoto.",
+      "Many copies came bundled with the NES itself."
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Most Olympic medals",
+   "category": "Sport",
+   "colour": "orange",
+   "measure": "Total medals (gold, silver and bronze), Summer Games, all time",
+   "note": "Source: Wikipedia, All-time Olympic Games medal table, through Paris 2024. Germany excludes East and West Germany, listed separately.",
+   "items": [
+    {
+     "rank": 1,
+     "name": "United States",
+     "value": "2,765",
+     "facts": [
+      "The US has won 1,105 golds, by far the most of any nation.",
+      "Swimmer Michael Phelps alone won 28 medals, 23 of them gold.",
+      "It topped the medal table again at Paris 2024.",
+      "Los Angeles hosts the next Summer Games in 2028."
+     ]
+    },
+    {
+     "rank": 2,
+     "name": "Soviet Union",
+     "value": "1,010",
+     "facts": [
+      "The Soviet Union competed at only nine Summer Games, from 1952 to 1988.",
+      "It won 395 golds in that time.",
+      "It topped the medal table at most of the Games it entered.",
+      "It boycotted the 1984 Los Angeles Games."
+     ]
+    },
+    {
+     "rank": 3,
+     "name": "Great Britain",
+     "value": "981",
+     "facts": [
+      "Nearly 300 of Britain's medals are gold.",
+      "It is the only nation to win gold at every Summer Games.",
+      "London has hosted three times, in 1908, 1948 and 2012."
+     ]
+    },
+    {
+     "rank": 4,
+     "name": "France",
+     "value": "815",
+     "facts": [
+      "France has won about 240 golds.",
+      "Frenchman Pierre de Coubertin founded the modern Olympics.",
+      "Paris has hosted three times, in 1900, 1924 and 2024."
+     ]
+    },
+    {
+     "rank": 5,
+     "name": "China",
+     "value": "727",
+     "facts": [
+      "China has won over 300 golds.",
+      "It won its first Summer medals only in 1984, in Los Angeles.",
+      "It topped the gold table when Beijing hosted in 2008.",
+      "Diving and table tennis are its strongest sports."
+     ]
+    },
+    {
+     "rank": 6,
+     "name": "Germany",
+     "value": "687",
+     "facts": [
+      "Germany has won 214 golds.",
+      "East Germany won another 409 medals, counted separately.",
+      "West Germany and a joint German team are also counted separately.",
+      "Berlin hosted in 1936 and Munich in 1972."
+     ]
+    },
+    {
+     "rank": 7,
+     "name": "Italy",
+     "value": "658",
+     "facts": [
+      "Italy has won about 230 golds.",
+      "Fencing has brought Italy more medals than any other sport.",
+      "Rome hosted the Summer Games in 1960."
+     ]
+    },
+    {
+     "rank": 8,
+     "name": "Australia",
+     "value": "600",
+     "facts": [
+      "Australia has won more than 180 golds.",
+      "Its 18 golds at Paris 2024 were its best ever.",
+      "Swimming has brought it more medals than any other sport.",
+      "Brisbane will host the Summer Games in 2032."
+     ]
+    },
+    {
+     "rank": 9,
+     "name": "Japan",
+     "value": "542",
+     "facts": [
+      "Japan has won about 190 golds.",
+      "Tokyo hosted in 1964 and again in 2021, a year late due to Covid.",
+      "Judo and wrestling are its most successful sports."
+     ]
+    },
+    {
+     "rank": 10,
+     "name": "Hungary",
+     "value": "530",
+     "facts": [
+      "Hungary has won more than 180 golds.",
+      "It has under 10 million people, so it wins far more than its size suggests.",
+      "Its men's water polo team has won nine golds, a record."
+     ]
+    }
+   ]
+  }
+ ]
+}
